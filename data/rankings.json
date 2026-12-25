@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T22:52:30.140Z",
-  "totalStoriesCounted": 60,
+  "updated": "2026-12-25T23:11:01.989Z",
+  "totalStoriesCounted": 61,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -61,18 +61,19 @@
     "s-f30cf6a4",
     "s-ac59b28a",
     "s-9c1711b9",
-    "s-ae257c61"
+    "s-ae257c61",
+    "s-5155d07b"
   ],
   "countries": [
     {
       "country": "United States",
       "region": "Americas",
-      "totalScore": 2579,
-      "count": 29,
+      "totalScore": 2661,
+      "count": 30,
       "maxScore": 99,
       "minYear": 2006,
       "maxYear": 2026,
-      "avgScore": 88.9
+      "avgScore": 88.7
     },
     {
       "country": "India",
