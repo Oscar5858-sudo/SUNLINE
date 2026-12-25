@@ -16,10 +16,11 @@ Browseable immediately without login, open source (MIT), and powered strictly by
    - Stories newly added in the latest 6-hour update cycle stand out with a faster, brighter gold and coral-pink double pulsing ring.
    - Tapping a marker opens its story directly or filters and scrolls the feed to that location.
 
-3. **Automated 8-Feed Live RSS/Atom Pipeline (`scripts/fetch-stories.mjs`)**
-   - Zero npm dependencies (Node 20+).
-   - Active verified sources: **Good News Network**, **Reasons to be Cheerful**, **Good Good Good**, **The Optimist Daily**, **Our World in Data**, **ScienceDaily**, **NASA**, and **ESA Space**.
-   - Refreshed every 6 hours via `.github/workflows/update-feed.yml` or on demand via `POST /api/refresh`.
+3. **Automated 10-Feed Live RSS/Atom Pipeline
+
+- Zero npm dependencies (Node 20+).
+- Active sources: Good News Network, Reasons to be Cheerful, Good Good Good, The Optimist Daily, Positive News, The Better India, Our World in Data, ScienceDaily, NASA, and ESA Space.
+- Automatically refreshed every 6 hours through GitHub Actions, with manual workflow dispatch support.
 
 4. **20-Year Verified Historical Archive (`data/archive.json`, `scripts/build-archive.mjs`)**
    - 26 landmark positive milestones covering **every year from 2006 to 2026** across Americas, Europe, Africa, Asia-Pacific, and Global.
