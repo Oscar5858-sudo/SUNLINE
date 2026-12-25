@@ -1,6 +1,6 @@
 import { initSunlineScene, REGIONS } from './scene.js';
 
-const REPO_URL = 'https://github.com/Oscar5858-sudo/sunline-1627';
+const REPO_URL = 'https://github.com/Oscar5858-sudo/SUNLINE';
 const BLOCK_NEGATIVE = /\b(war|warfare|killed|kills|killing|dead|deaths?|died|fatal|murder|homicide|attack|airstrike|shooting|terror|crash|disaster|wildfire|hurricane|trump|biden|election|virus|pandemic|suicide|overdose|abuse|scam|lawsuit|indicted|arrested|bankruptcy|layoffs?|recession)\b/i;
 const BLOCK_CLICKBAIT = /\b(you won't believe|shocking truth|jaw[- ]dropping|will blow your mind|doctors hate|one weird trick|what happened next|you need to see|destroys|slams|blasts|epic fail|exposed|secret revealed)\b/i;
 const TRACKING_PARAMS = new Set([
