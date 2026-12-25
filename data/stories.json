@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T20:12:42.474Z",
+  "updated": "2026-12-25T22:47:17.610Z",
   "bounty": "https://poidh.xyz/base/bounty/1627",
   "stats": {
     "fetched": 315,
     "verified": 48,
     "rejected": 53,
-    "newCount": 40,
+    "newCount": 32,
     "locatedCount": 33,
     "imageCount": 48,
     "sourcesActive": [
@@ -21,19 +21,19 @@
     ],
     "regionCounts": {
       "Americas": 16,
-      "Europe": 3,
+      "Europe": 2,
       "Africa": 0,
       "Asia-Pacific": 11,
-      "Global": 18
+      "Global": 19
     },
     "categoryCounts": {
       "Community": 15,
-      "Health": 10,
-      "Science": 5,
-      "Space": 7,
+      "Science": 4,
       "Culture": 4,
-      "Wildlife": 3,
-      "Climate": 4
+      "Health": 9,
+      "Space": 8,
+      "Wildlife": 5,
+      "Climate": 3
     }
   },
   "rejectedSample": [
@@ -160,34 +160,42 @@
   ],
   "stories": [
     {
-      "id": "s-0434f347",
-      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
-      "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
-      "source": "Good News Network",
-      "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa's sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End helps drivers make the big decisions at the end of their car le",
-      "date": "2026-12-25T19:00:31.000Z",
+      "id": "s-a953c59b",
+      "title": "400+ People Rescued, 24 New Schools Opened: 11 IAS Officers Whose Work Inspired Us in 2026",
+      "url": "https://thebetterindia.com/governance/11-ias-officers-good-governance-india-2026-12939890",
+      "source": "The Better India",
+      "summary": "In Ranchi, 641 children from disadvantaged families were selected for private-school seats through an online lottery in May. In August, rescue teams evacuated hundreds of people from flood-hit Chitrakoot. In Madhya Pradesh, families began returning to a riverbank they had long av",
+      "date": "2026-12-25T13:30:37.000Z",
       "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/screengrab-Lease-End-via-YouTube.jpg",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-15-55-24.png",
       "firstSeenAt": "2026-12-25T20:12:27.985Z",
       "isNew": true,
-      "score": 88
+      "score": 95
     },
     {
-      "id": "s-a9441ef9",
-      "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
-      "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
-      "source": "Good News Network",
-      "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was on",
-      "date": "2026-12-25T16:30:16.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Unsplash-collage-.jpg",
-      "firstSeenAt": "2026-12-25T16:56:24.335Z",
+      "id": "s-5f6718d1",
+      "title": "How The Better India Readers Helped 2 Mumbai Mums Get 100 Orders for Their Lemon Peel Cleaners",
+      "url": "https://thebetterindia.com/impact/sonia-farheen-mumbai-mothers-startup-urthy-lemon-peel-bioenzyme-cleaners-impact-12942981",
+      "source": "The Better India",
+      "summary": "What can a few discarded lemon peels do? For Mumbai-based mothers Sonia Verma and Farheen Ali, they became the starting point of a business built around sustainable cleaning. And when The Better India told their story, those peels found an audience far beyond the homes where thei",
+      "date": "2026-12-25T11:30:38.000Z",
+      "category": "Community",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Mumbai, India",
+        "lat": 19.08,
+        "lon": 72.88
+      },
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/urthy-2026-12-24-11-45-51.png",
+      "firstSeenAt": "2026-12-25T20:12:27.985Z",
       "isNew": true,
-      "score": 88
+      "score": 86
     },
     {
       "id": "s-f3fbf924",
@@ -209,69 +217,27 @@
       "score": 86
     },
     {
-      "id": "s-c66e9ff8",
-      "title": "17-Year-Old 'Sock Kid' Collects and Donates More than 20,000 Winter Items Over 10 Years",
-      "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+      "id": "s-0434f347",
+      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+      "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
       "source": "Good News Network",
-      "summary": "Aiden Silverton was 7 when he spotted a hole in a stranger's sock. Ten winters later, the Fort Thomas, Kentucky, teen known as \"The Sock Kid\" is wrapping up his final clothing drive after collecting more than 20,000 winter items over the past decade for those in need. It all star",
-      "date": "2026-12-25T14:00:48.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Kentucky, USA",
-        "lat": 37.84,
-        "lon": -84.27
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-26.jpg",
-      "firstSeenAt": "2026-12-25T14:20:02.907Z",
-      "isNew": true,
-      "score": 85
-    },
-    {
-      "id": "s-a953c59b",
-      "title": "400+ People Rescued, 24 New Schools Opened: 11 IAS Officers Whose Work Inspired Us in 2026",
-      "url": "https://thebetterindia.com/governance/11-ias-officers-good-governance-india-2026-12939890",
-      "source": "The Better India",
-      "summary": "In Ranchi, 641 children from disadvantaged families were selected for private-school seats through an online lottery in May. In August, rescue teams evacuated hundreds of people from flood-hit Chitrakoot. In Madhya Pradesh, families began returning to a riverbank they had long av",
-      "date": "2026-12-25T13:30:37.000Z",
+      "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa's sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End helps drivers make the big decisions at the end of their car le",
+      "date": "2026-12-25T19:00:31.000Z",
       "category": "Community",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-15-55-24.png",
-      "firstSeenAt": "2026-12-25T20:12:27.985Z",
-      "isNew": true,
-      "score": 95
-    },
-    {
-      "id": "s-428479ac",
-      "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
-      "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
-      "source": "Good News Network",
-      "summary": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week. That’s how he was supporting himself and his wife, who has not been able to work since suffering a heart attack in 2002. Melbourne conten",
-      "date": "2026-12-25T13:00:43.000Z",
-      "category": "Health",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "Melbourne, Australia",
-        "lat": -37.81,
-        "lon": 144.96
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Paul-McCarthy-courtesy-of-Samuel-Weidenhofer-Nathan-Stafford-GoFundMe.webp",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/screengrab-Lease-End-via-YouTube.jpg",
       "firstSeenAt": "2026-12-25T20:12:27.985Z",
       "isNew": true,
       "score": 88
     },
     {
-      "id": "s-5f6718d1",
-      "title": "How The Better India Readers Helped 2 Mumbai Mums Get 100 Orders for Their Lemon Peel Cleaners",
-      "url": "https://thebetterindia.com/impact/sonia-farheen-mumbai-mothers-startup-urthy-lemon-peel-bioenzyme-cleaners-impact-12942981",
+      "id": "s-ed7caaf0",
+      "title": "5 Smart Ways To Reuse Orange & Lemon Peels, Inspired by Gardeners, Founders & DIY Enthusiasts",
+      "url": "https://thebetterindia.com/sustainability/orange-lemon-peel-uses-home-winter-12938362",
       "source": "The Better India",
-      "summary": "What can a few discarded lemon peels do? For Mumbai-based mothers Sonia Verma and Farheen Ali, they became the starting point of a business built around sustainable cleaning. And when The Better India told their story, those peels found an audience far beyond the homes where thei",
-      "date": "2026-12-25T11:30:38.000Z",
+      "summary": "On a sunny winter afternoon, there is almost nothing as satisfying as sitting outdoors with an orange. You peel off the skin, share a few segments with someone sitting beside you, and soon enough, there is a small pile of orange peels waiting to be thrown away. But before you gat",
+      "date": "2026-12-25T05:30:37.000Z",
       "category": "Community",
       "region": "Asia-Pacific",
       "location": {
@@ -279,7 +245,7 @@
         "lat": 19.08,
         "lon": 72.88
       },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/urthy-2026-12-24-11-45-51.png",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/uses-of-orange-peels-2026-12-23-08-23-27.png",
       "firstSeenAt": "2026-12-25T20:12:27.985Z",
       "isNew": true,
       "score": 86
@@ -304,25 +270,6 @@
       "score": 86
     },
     {
-      "id": "s-ed7caaf0",
-      "title": "5 Smart Ways To Reuse Orange & Lemon Peels, Inspired by Gardeners, Founders & DIY Enthusiasts",
-      "url": "https://thebetterindia.com/sustainability/orange-lemon-peel-uses-home-winter-12938362",
-      "source": "The Better India",
-      "summary": "On a sunny winter afternoon, there is almost nothing as satisfying as sitting outdoors with an orange. You peel off the skin, share a few segments with someone sitting beside you, and soon enough, there is a small pile of orange peels waiting to be thrown away. But before you gat",
-      "date": "2026-12-25T05:30:37.000Z",
-      "category": "Community",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "Mumbai, India",
-        "lat": 19.08,
-        "lon": 72.88
-      },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/uses-of-orange-peels-2026-12-23-08-23-27.png",
-      "firstSeenAt": "2026-12-25T20:12:27.985Z",
-      "isNew": true,
-      "score": 86
-    },
-    {
       "id": "s-3321136f",
       "title": "Who Was the Carnatic Singer Who Won Sarojini Naidu’s Admiration?",
       "url": "https://thebetterindia.com/culture/ms-subbulakshmi-sarojini-naidu-nightingale-of-india-12943119",
@@ -342,53 +289,57 @@
       "score": 86
     },
     {
-      "id": "s-04450396",
-      "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are 'Worth a Detour'",
-      "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+      "id": "s-428479ac",
+      "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+      "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
       "source": "Good News Network",
-      "summary": "A new pastime is taking root across the world thanks to a software designer who loves old trees. Ancient Trees is an app that lets you see which old or quirky trees are nearby in your area, and which are \"worth a detour,\" as the designer, Hidde Burgmans, always says. He planted t",
-      "date": "2026-12-24T20:00:59.000Z",
-      "category": "Wildlife",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Harlington-Yew-of-London-credit-Ethan-Doyle-White-CC-BY-SA-4.0.jpg",
-      "firstSeenAt": "2026-12-24T20:00:59.000Z",
-      "isNew": false,
-      "score": 88
-    },
-    {
-      "id": "s-62b2959d",
-      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
-      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-      "source": "Good News Network",
-      "summary": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world's largest metropolises. Over the past decade, Seoul scientists have recorded the gradual return of the Eurasian river otter to the Han River, with a solitary individual in ",
-      "date": "2026-12-24T16:30:59.000Z",
-      "category": "Wildlife",
+      "summary": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week. That’s how he was supporting himself and his wife, who has not been able to work since suffering a heart attack in 2002. Melbourne conten",
+      "date": "2026-12-25T13:00:43.000Z",
+      "category": "Health",
       "region": "Asia-Pacific",
       "location": {
-        "name": "Seoul, South Korea",
-        "lat": 37.57,
-        "lon": 126.98
+        "name": "Melbourne, Australia",
+        "lat": -37.81,
+        "lon": 144.96
       },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-pair-of-otters-in-the-Han-River-in-Seoul-Image-by-%C2%A9-hangnamori-via-iNaturalist-CC-BY-NC-4.0.jpg",
-      "firstSeenAt": "2026-12-24T16:30:59.000Z",
-      "isNew": false,
-      "score": 85
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Paul-McCarthy-courtesy-of-Samuel-Weidenhofer-Nathan-Stafford-GoFundMe.webp",
+      "firstSeenAt": "2026-12-25T20:12:27.985Z",
+      "isNew": true,
+      "score": 88
     },
     {
-      "id": "s-bba4d7c9",
-      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-      "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+      "id": "s-a9441ef9",
+      "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+      "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
       "source": "Good News Network",
-      "summary": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children's grandmother, then gave the shivering kids their own sweatshirts. Kevin Dennis, George Ridener and Michael Talley are se",
-      "date": "2026-12-24T15:00:26.000Z",
-      "category": "Community",
+      "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was on",
+      "date": "2026-12-25T16:30:16.000Z",
+      "category": "Health",
       "region": "Global",
       "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
-      "firstSeenAt": "2026-12-24T15:00:26.000Z",
-      "isNew": false,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Unsplash-collage-.jpg",
+      "firstSeenAt": "2026-12-25T16:56:24.335Z",
+      "isNew": true,
       "score": 88
+    },
+    {
+      "id": "s-c66e9ff8",
+      "title": "17-Year-Old 'Sock Kid' Collects and Donates More than 20,000 Winter Items Over 10 Years",
+      "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+      "source": "Good News Network",
+      "summary": "Aiden Silverton was 7 when he spotted a hole in a stranger's sock. Ten winters later, the Fort Thomas, Kentucky, teen known as \"The Sock Kid\" is wrapping up his final clothing drive after collecting more than 20,000 winter items over the past decade for those in need. It all star",
+      "date": "2026-12-25T14:00:48.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Kentucky, USA",
+        "lat": 37.84,
+        "lon": -84.27
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-26.jpg",
+      "firstSeenAt": "2026-12-25T14:20:02.907Z",
+      "isNew": false,
+      "score": 85
     },
     {
       "id": "s-cd21b3e9",
@@ -403,21 +354,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/farming-lessons-in-school-2026-12-23-18-11-30.png",
       "firstSeenAt": "2026-12-25T20:12:27.985Z",
       "isNew": true,
-      "score": 89
-    },
-    {
-      "id": "s-6608b62d",
-      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
-      "date": "2026-12-24T14:22:59.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/blood-pressure-measurement-heart-cardiology.webp",
-      "firstSeenAt": "2026-12-24T14:22:59.000Z",
-      "isNew": false,
       "score": 89
     },
     {
@@ -440,57 +376,53 @@
       "score": 86
     },
     {
-      "id": "s-5e39f0c1",
-      "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-      "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-      "source": "Good News Network",
-      "summary": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with their family. The boys arrived on Dec. 27, 2024, at 23 weeks a",
-      "date": "2026-12-24T13:00:09.000Z",
+      "id": "s-6608b62d",
+      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+      "date": "2026-12-24T14:22:59.000Z",
       "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "Houston, USA",
-        "lat": 29.76,
-        "lon": -95.37
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Brown-family-at-home-courtesy-of-Jason-Brown.jpg",
-      "firstSeenAt": "2026-12-24T13:00:09.000Z",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/blood-pressure-measurement-heart-cardiology.webp",
+      "firstSeenAt": "2026-12-24T14:22:59.000Z",
       "isNew": false,
-      "score": 88
+      "score": 89
     },
     {
-      "id": "s-8a55f48d",
-      "title": "Did Gajar Ka Halwa Come From Persia? Tracing the History of This Winter Dessert",
-      "url": "https://thebetterindia.com/food/history-of-gajar-ka-halwa-winter-delicacy-12938306",
-      "source": "The Better India",
-      "summary": "Come December, red carrots begin to find their way into Indian vegetable markets. At home, they generally mean one thing. Someone is going to make gajar ka halwa . The preparation is familiar to many Indian families. Carrots are washed, peeled, and grated , then cooked slowly wit",
-      "date": "2026-12-24T11:30:38.000Z",
-      "category": "Culture",
+      "id": "s-62b2959d",
+      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+      "source": "Good News Network",
+      "summary": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world's largest metropolises. Over the past decade, Seoul scientists have recorded the gradual return of the Eurasian river otter to the Han River, with a solitary individual in ",
+      "date": "2026-12-24T16:30:59.000Z",
+      "category": "Wildlife",
       "region": "Asia-Pacific",
       "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
+        "name": "Seoul, South Korea",
+        "lat": 37.57,
+        "lon": 126.98
       },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/gajar-ka-halwa-history-2026-12-23-07-59-08.png",
-      "firstSeenAt": "2026-12-25T20:12:27.985Z",
-      "isNew": true,
-      "score": 86
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-pair-of-otters-in-the-Han-River-in-Seoul-Image-by-%C2%A9-hangnamori-via-iNaturalist-CC-BY-NC-4.0.jpg",
+      "firstSeenAt": "2026-12-24T16:30:59.000Z",
+      "isNew": false,
+      "score": 85
     },
     {
-      "id": "s-14ec0f00",
-      "title": "Scientists discover a surprisingly human trait in baboons",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-      "source": "ScienceDaily",
-      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-      "date": "2026-12-24T10:24:55.000Z",
+      "id": "s-04450396",
+      "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are 'Worth a Detour'",
+      "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+      "source": "Good News Network",
+      "summary": "A new pastime is taking root across the world thanks to a software designer who loves old trees. Ancient Trees is an app that lets you see which old or quirky trees are nearby in your area, and which are \"worth a detour,\" as the designer, Hidde Burgmans, always says. He planted t",
+      "date": "2026-12-24T20:00:59.000Z",
       "category": "Wildlife",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
-      "firstSeenAt": "2026-12-24T10:24:55.000Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Harlington-Yew-of-London-credit-Ethan-Doyle-White-CC-BY-SA-4.0.jpg",
+      "firstSeenAt": "2026-12-24T20:00:59.000Z",
       "isNew": false,
-      "score": 86
+      "score": 88
     },
     {
       "id": "s-cd77e614",
@@ -512,6 +444,93 @@
       "score": 87
     },
     {
+      "id": "s-14ec0f00",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "source": "ScienceDaily",
+      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "date": "2026-12-24T10:24:55.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
+      "firstSeenAt": "2026-12-24T10:24:55.000Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-5e39f0c1",
+      "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+      "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+      "source": "Good News Network",
+      "summary": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with their family. The boys arrived on Dec. 27, 2024, at 23 weeks a",
+      "date": "2026-12-24T13:00:09.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "Houston, USA",
+        "lat": 29.76,
+        "lon": -95.37
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Brown-family-at-home-courtesy-of-Jason-Brown.jpg",
+      "firstSeenAt": "2026-12-24T13:00:09.000Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
+      "id": "s-bba4d7c9",
+      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+      "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+      "source": "Good News Network",
+      "summary": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children's grandmother, then gave the shivering kids their own sweatshirts. Kevin Dennis, George Ridener and Michael Talley are se",
+      "date": "2026-12-24T15:00:26.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
+      "firstSeenAt": "2026-12-24T15:00:26.000Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
+      "id": "s-a387f6e4",
+      "title": "Thailand's bigger rooftop solar subsidy could make small systems free",
+      "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Thailand will now pay up to 75,000 baht (about $2,170) toward a household's rooftop solar panels, a 50 percent jump from the original grant, and it has opened the rooftop solar subsidy to systems as small as 3 kilowatts. For many families, tha",
+      "date": "2026-12-24T00:00:05.000Z",
+      "category": "Climate",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Thailand",
+        "lat": 15.87,
+        "lon": 100.99
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/solar-panels-on-the-roof-Depositphotos_61882185_S.jpg",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 92
+    },
+    {
+      "id": "s-8a55f48d",
+      "title": "Did Gajar Ka Halwa Come From Persia? Tracing the History of This Winter Dessert",
+      "url": "https://thebetterindia.com/food/history-of-gajar-ka-halwa-winter-delicacy-12938306",
+      "source": "The Better India",
+      "summary": "Come December, red carrots begin to find their way into Indian vegetable markets. At home, they generally mean one thing. Someone is going to make gajar ka halwa . The preparation is familiar to many Indian families. Carrots are washed, peeled, and grated , then cooked slowly wit",
+      "date": "2026-12-24T11:30:38.000Z",
+      "category": "Culture",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/gajar-ka-halwa-history-2026-12-23-07-59-08.png",
+      "firstSeenAt": "2026-12-25T20:12:27.985Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
       "id": "s-a6788598",
       "title": "How This Bengaluru Mother Gets Her Kids to Bake, Make Gifts & Celebrate a Greener Christmas",
       "url": "https://thebetterindia.com/parenting/sustainable-christmas-decor-baking-ideas-bangalore-family-12942773",
@@ -529,6 +548,78 @@
       "firstSeenAt": "2026-12-25T20:12:27.985Z",
       "isNew": true,
       "score": 86
+    },
+    {
+      "id": "s-6fce98a4",
+      "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
+      "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+      "source": "Good Good Good",
+      "summary": "The Maryland Deaf Community Center opened in August 2026, and it’s already proved to be a foundational part of the community for Deaf families in Frederick.",
+      "date": "2026-12-23T21:20:00.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "Maryland, USA",
+        "lat": 39,
+        "lon": -76.85
+      },
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2c3a77db8259ba27b46cd4_6b2c3a76db8259ba27b46cb6_deaf-santa-claus-frederick-maryland-featured-4.webp",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 87
+    },
+    {
+      "id": "s-c1b642f0",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "source": "NASA",
+      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, M",
+      "date": "2026-12-23T17:00:09.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Pasadena, USA",
+        "lat": 34.15,
+        "lon": -118.14
+      },
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+      "firstSeenAt": "2026-12-25T18:25:55.669Z",
+      "isNew": true,
+      "score": 84
+    },
+    {
+      "id": "s-0092c554",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "source": "NASA",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity ",
+      "date": "2026-12-23T22:42:08.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
+      "firstSeenAt": "2026-12-25T18:25:55.669Z",
+      "isNew": true,
+      "score": 84
+    },
+    {
+      "id": "s-fbbe641c",
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "source": "ESA Space",
+      "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
+      "date": "2026-12-23T09:00:00.000Z",
+      "category": "Climate",
+      "region": "Global",
+      "location": null,
+      "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 87
     },
     {
       "id": "s-089d5752",
@@ -550,31 +641,12 @@
       "score": 86
     },
     {
-      "id": "s-a387f6e4",
-      "title": "Thailand's bigger rooftop solar subsidy could make small systems free",
-      "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Thailand will now pay up to 75,000 baht (about $2,170) toward a household's rooftop solar panels, a 50 percent jump from the original grant, and it has opened the rooftop solar subsidy to systems as small as 3 kilowatts. For many families, tha",
-      "date": "2026-12-24T00:00:05.000Z",
-      "category": "Climate",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "Thailand",
-        "lat": 15.87,
-        "lon": 100.99
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/solar-panels-on-the-roof-Depositphotos_61882185_S.jpg",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": true,
-      "score": 92
-    },
-    {
-      "id": "s-0092c554",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "id": "s-7980afe3",
+      "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
       "source": "NASA",
-      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity ",
-      "date": "2026-12-23T22:42:08.000Z",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24",
+      "date": "2026-12-23T16:02:41.000Z",
       "category": "Space",
       "region": "Americas",
       "location": {
@@ -582,27 +654,8 @@
         "lat": 38.88,
         "lon": -77.02
       },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
       "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
-      "score": 87
-    },
-    {
-      "id": "s-6fce98a4",
-      "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
-      "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
-      "source": "Good Good Good",
-      "summary": "The Maryland Deaf Community Center opened in August 2026, and it’s already proved to be a foundational part of the community for Deaf families in Frederick.",
-      "date": "2026-12-23T21:20:00.000Z",
-      "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "Maryland, USA",
-        "lat": 39,
-        "lon": -76.85
-      },
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2c3a77db8259ba27b46cd4_6b2c3a76db8259ba27b46cb6_deaf-santa-claus-frederick-maryland-featured-4.webp",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
       "isNew": true,
       "score": 90
     },
@@ -626,89 +679,6 @@
       "score": 82
     },
     {
-      "id": "s-90e114f9",
-      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-      "source": "ScienceDaily",
-      "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventio",
-      "date": "2026-12-23T17:27:40.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/strong-flexible-transparent-wood.webp",
-      "firstSeenAt": "2026-12-25T14:20:02.907Z",
-      "isNew": true,
-      "score": 86
-    },
-    {
-      "id": "s-c1b642f0",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "source": "NASA",
-      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, M",
-      "date": "2026-12-23T17:00:09.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Pasadena, USA",
-        "lat": 34.15,
-        "lon": -118.14
-      },
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-      "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
-      "score": 84
-    },
-    {
-      "id": "s-7980afe3",
-      "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "source": "NASA",
-      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24",
-      "date": "2026-12-23T16:02:41.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
-      },
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
-      "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
-      "score": 90
-    },
-    {
-      "id": "s-9a1bef3e",
-      "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
-      "source": "ScienceDaily",
-      "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
-      "date": "2026-12-23T11:51:31.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/greek-salad-and-olive-oil-mediterranean-diet-sea.webp",
-      "firstSeenAt": "2026-12-25T20:12:27.985Z",
-      "isNew": true,
-      "score": 86
-    },
-    {
-      "id": "s-fbbe641c",
-      "title": "Latest updates: BepiColombo's arrival at Mercury",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-      "source": "ESA Space",
-      "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-      "date": "2026-12-23T09:00:00.000Z",
-      "category": "Climate",
-      "region": "Global",
-      "location": null,
-      "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": true,
-      "score": 87
-    },
-    {
       "id": "s-e0089e81",
       "title": "Old mice regained youthful bone-building cells after three months of this treatment",
       "url": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
@@ -724,45 +694,7 @@
       },
       "image": "https://www.optimistdaily.com/wp-content/uploads/spongy-bone-tissue-affected-by-Depositphotos_159076142_S.jpg",
       "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": true,
-      "score": 83
-    },
-    {
-      "id": "s-356e0a8b",
-      "title": "Infinite scroll on trial: why TikTok and Meta are being forced to redesign",
-      "url": "https://www.optimistdaily.com/2026/12/infinite-scroll-on-trial-why-tiktok-and-meta-are-being-forced-to-redesign/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For years, the argument about social media and young people usually centered on content: what kids see, who they talk to, what gets taken down. This month, the focus shifted in an important way. On two continents, the companies were made to an",
-      "date": "2026-12-23T00:00:20.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "Europe",
-        "lat": 49,
-        "lon": 14
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/teenage-girl-using-smartphone-while-Depositphotos_667668812_S.jpg",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": true,
-      "score": 83
-    },
-    {
-      "id": "s-a4c92161",
-      "title": "A Harvard psychiatrist and Zen priest on why you might not need resolutions this year",
-      "url": "https://www.optimistdaily.com/2026/12/a-harvard-psychiatrist-and-zen-priest-on-why-you-might-not-need-resolutions-this-year/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Every January, it feels like every industry is geared toward pointing out what's wrong with us. Lose the weight, clear the clutter, chase the promotion. New Year's resolutions arrive wrapped in the language of improvement, and the unspoken mes",
-      "date": "2026-12-23T00:00:04.000Z",
-      "category": "Community",
-      "region": "Americas",
-      "location": {
-        "name": "Boston, USA",
-        "lat": 42.36,
-        "lon": -71.06
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/cropped-image-woman-cozy-grey-Depositphotos_769424744_S.jpg",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": true,
+      "isNew": false,
       "score": 83
     },
     {
@@ -785,23 +717,57 @@
       "score": 84
     },
     {
-      "id": "s-9e951197",
-      "title": "A Seattle artist is removing deadnames from Christmas stockings for free: ‘Something I could do for trans folks’",
-      "url": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
-      "source": "Good Good Good",
-      "summary": "Molly Hottle uses a century-old machine to create personalized, hand-embroidered apparel. This Christmas, she’s doing something a little different.",
-      "date": "2026-12-22T21:59:00.000Z",
-      "category": "Culture",
+      "id": "s-356e0a8b",
+      "title": "Infinite scroll on trial: why TikTok and Meta are being forced to redesign",
+      "url": "https://www.optimistdaily.com/2026/12/infinite-scroll-on-trial-why-tiktok-and-meta-are-being-forced-to-redesign/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For years, the argument about social media and young people usually centered on content: what kids see, who they talk to, what gets taken down. This month, the focus shifted in an important way. On two continents, the companies were made to an",
+      "date": "2026-12-23T00:00:20.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "Europe",
+        "lat": 49,
+        "lon": 14
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/teenage-girl-using-smartphone-while-Depositphotos_667668812_S.jpg",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
+      "id": "s-a4c92161",
+      "title": "A Harvard psychiatrist and Zen priest on why you might not need resolutions this year",
+      "url": "https://www.optimistdaily.com/2026/12/a-harvard-psychiatrist-and-zen-priest-on-why-you-might-not-need-resolutions-this-year/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Every January, it feels like every industry is geared toward pointing out what's wrong with us. Lose the weight, clear the clutter, chase the promotion. New Year's resolutions arrive wrapped in the language of improvement, and the unspoken mes",
+      "date": "2026-12-23T00:00:04.000Z",
+      "category": "Community",
       "region": "Americas",
       "location": {
-        "name": "Seattle, USA",
-        "lat": 47.61,
-        "lon": -122.33
+        "name": "Boston, USA",
+        "lat": 42.36,
+        "lon": -71.06
       },
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2af1d0cb1f2ccafd34eca6_6b2af1cfee1bd46e937fbe47_deadnames-christmas-stocking-embroidery-featured.webp",
-      "firstSeenAt": "2026-12-25T20:12:42.474Z",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/cropped-image-woman-cozy-grey-Depositphotos_769424744_S.jpg",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
+      "id": "s-9a1bef3e",
+      "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+      "source": "ScienceDaily",
+      "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
+      "date": "2026-12-23T11:51:31.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/greek-salad-and-olive-oil-mediterranean-diet-sea.webp",
+      "firstSeenAt": "2026-12-25T20:12:27.985Z",
       "isNew": true,
-      "score": 87
+      "score": 86
     },
     {
       "id": "s-2197b209",
@@ -821,6 +787,40 @@
       "firstSeenAt": "2026-12-25T20:12:42.474Z",
       "isNew": true,
       "score": 83
+    },
+    {
+      "id": "s-9e951197",
+      "title": "A Seattle artist is removing deadnames from Christmas stockings for free: ‘Something I could do for trans folks’",
+      "url": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
+      "source": "Good Good Good",
+      "summary": "Molly Hottle uses a century-old machine to create personalized, hand-embroidered apparel. This Christmas, she’s doing something a little different.",
+      "date": "2026-12-22T21:59:00.000Z",
+      "category": "Culture",
+      "region": "Americas",
+      "location": {
+        "name": "Seattle, USA",
+        "lat": 47.61,
+        "lon": -122.33
+      },
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2af1d0cb1f2ccafd34eca6_6b2af1cfee1bd46e937fbe47_deadnames-christmas-stocking-embroidery-featured.webp",
+      "firstSeenAt": "2026-12-25T20:12:42.474Z",
+      "isNew": true,
+      "score": 87
+    },
+    {
+      "id": "s-90e114f9",
+      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+      "source": "ScienceDaily",
+      "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventio",
+      "date": "2026-12-23T17:27:40.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/strong-flexible-transparent-wood.webp",
+      "firstSeenAt": "2026-12-25T14:20:02.907Z",
+      "isNew": false,
+      "score": 86
     },
     {
       "id": "s-2e89f005",
@@ -857,6 +857,25 @@
       "score": 83
     },
     {
+      "id": "s-231503f1",
+      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+      "source": "Reasons to be Cheerful",
+      "summary": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious experience. Not anymore, thou",
+      "date": "2026-12-21T08:00:20.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": {
+        "name": "Colombia",
+        "lat": 4.57,
+        "lon": -74.3
+      },
+      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_20220808_115832071-scaled.jpg",
+      "firstSeenAt": "2026-12-25T20:12:42.474Z",
+      "isNew": true,
+      "score": 85
+    },
+    {
       "id": "s-9da8c8f8",
       "title": "This bacteria-powered computer gets more powerful as it grows",
       "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
@@ -870,40 +889,6 @@
       "firstSeenAt": "2026-12-25T20:12:42.474Z",
       "isNew": true,
       "score": 86
-    },
-    {
-      "id": "s-bb4af173",
-      "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
-      "url": "https://www.optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Sleep-deprived adults who napped or exercised after 30 hours awake scored about 22 percent higher on a memory test than those who rested without sleeping, according to a PNAS study of 54 healthy young adults. Both groups, of course, were still",
-      "date": "2026-12-22T00:00:33.000Z",
-      "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "Michigan, USA",
-        "lat": 44.31,
-        "lon": -85.6
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/woman-brown-relaxing-winter-sitting-Depositphotos_851466940_S.jpg",
-      "firstSeenAt": "2026-12-25T20:12:42.474Z",
-      "isNew": true,
-      "score": 83
-    },
-    {
-      "id": "s-f0e99a67",
-      "title": "This food packaging breaks down like an orange peel, and it's made from seaweed",
-      "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from Canadian retailers and food companies worth 26 m",
-      "date": "2026-12-22T00:00:31.000Z",
-      "category": "Climate",
-      "region": "Americas",
-      "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/underwater-california-kelp-forest-Depositphotos_60152311_S.jpg",
-      "firstSeenAt": "2026-12-25T20:12:42.474Z",
-      "isNew": true,
-      "score": 83
     },
     {
       "id": "s-13382261",
@@ -925,63 +910,6 @@
       "score": 80
     },
     {
-      "id": "s-231503f1",
-      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-      "source": "Reasons to be Cheerful",
-      "summary": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious experience. Not anymore, thou",
-      "date": "2026-12-21T08:00:20.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": {
-        "name": "Colombia",
-        "lat": 4.57,
-        "lon": -74.3
-      },
-      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_20220808_115832071-scaled.jpg",
-      "firstSeenAt": "2026-12-25T20:12:42.474Z",
-      "isNew": true,
-      "score": 85
-    },
-    {
-      "id": "s-f30cf6a4",
-      "title": "Host gifts, decoded: gifts to bring and gifts to ditch this season",
-      "url": "https://www.optimistdaily.com/2026/12/host-gifts-decoded-gifts-to-bring-and-gifts-to-ditch-this-season/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Maybe the following scene is familiar to you: you’re at a gathering at a good friend or loved one’s home, and suddenly the doorbell rings, announcing the arrival of more guests. At the same time, the oven timer starts going off. Your host is t",
-      "date": "2026-12-21T00:00:58.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": {
-        "name": "United States",
-        "lat": 39.83,
-        "lon": -98.58
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/hands-mittens-holding-craft-gift-Depositphotos_221731240_S.jpg",
-      "firstSeenAt": "2026-12-25T20:12:42.474Z",
-      "isNew": true,
-      "score": 83
-    },
-    {
-      "id": "s-ac59b28a",
-      "title": "Why surgical trainees could soon practice on 3D-printed body parts",
-      "url": "https://www.optimistdaily.com/2026/12/why-surgical-trainees-could-soon-practice-on-3d-printed-body-parts/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Ear, nose and throat surgery accounts for 22 percent of recorded 3D-printed model use in surgical training, more than any other specialty, according to a 2024 systematic review in the Journal of Surgical Research. Urology ranks third at 12 per",
-      "date": "2026-12-21T00:00:03.000Z",
-      "category": "Science",
-      "region": "Europe",
-      "location": {
-        "name": "Spain",
-        "lat": 40.46,
-        "lon": -3.75
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/3d-printer-mechanism-working-yelement-Depositphotos_132278526_S.jpg",
-      "firstSeenAt": "2026-12-25T20:12:42.474Z",
-      "isNew": true,
-      "score": 83
-    },
-    {
       "id": "s-5da291cb",
       "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
       "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
@@ -997,6 +925,21 @@
       "score": 83
     },
     {
+      "id": "s-1a92906a",
+      "title": "Shelter dog outlives cancer prognosis by 7 years: ‘Proof that a diagnosis doesn’t define a pet’s future’",
+      "url": "https://www.goodgoodgood.co/articles/shelter-dog-gibson-best-friends-animal-society",
+      "source": "Good Good Good",
+      "summary": "Gibson arrived at a shelter in Los Angeles with just three months left to live. After defying the odds, he’s still looking for a forever family.",
+      "date": "2026-12-18T20:51:00.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b259c6da4da14ba77d92042_6b259c6c734242a50ac4215b_shelter-dog-gibson-best-friends-animal-society-featured-2.webp",
+      "firstSeenAt": "2026-12-25T22:47:17.610Z",
+      "isNew": true,
+      "score": 84
+    },
+    {
       "id": "s-6e66ae84",
       "title": "After family estrangement, there is profound joy in ‘chosen family’",
       "url": "https://www.goodgoodgood.co/articles/estrangement-chosen-family-guest-essay",
@@ -1009,7 +952,64 @@
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b25a40efcf77194c03471c0_6b25a40da07c2db594f5034c_estrangement-chosen-family-guest-essay-featured.webp",
       "firstSeenAt": "2026-12-25T20:12:42.474Z",
       "isNew": true,
+      "score": 81
+    },
+    {
+      "id": "s-238cb74c",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "source": "ESA Space",
+      "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from",
+      "date": "2026-12-18T13:00:00.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Europe",
+        "lat": 49,
+        "lon": 14
+      },
+      "image": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp",
+      "firstSeenAt": "2026-12-25T22:47:17.610Z",
+      "isNew": true,
       "score": 84
+    },
+    {
+      "id": "s-9c1711b9",
+      "title": "Podcast Transcript December 18th, 2026— Free birth care, safer social feeds and fewer oil imports: our last roundup of 2026",
+      "url": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-18th-2026-free-birth-care-safer-social-feeds-and-fewer-oil-imports-our-last-roundup-of-2026/",
+      "source": "The Optimist Daily",
+      "summary": "Episode Description: For the first time, electric cars outsold gas-only cars across the EU over a full year, and between March and August they saved Europe $3.1 billion in oil imports. Not a bad result for a year of fuel price shocks. Arielle and Karissa close out 2026 with ten s",
+      "date": "2026-12-18T16:30:35.000Z",
+      "category": "Community",
+      "region": "Americas",
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54,
+        "lon": -2
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/Podcast-Logo-3000-%C3%97-3000-px-2-15-1024x1024.png",
+      "firstSeenAt": "2026-12-25T22:47:17.610Z",
+      "isNew": true,
+      "score": 89
+    },
+    {
+      "id": "s-ae257c61",
+      "title": "The Traveling Museum of Palestinian Nature",
+      "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+      "source": "Reasons to be Cheerful",
+      "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation. A white Nissan pickup truck winds through the desert of the West Bank, inching along the 40-kilometer (25-mile) route from Bethlehem City (or",
+      "date": "2026-12-18T08:00:27.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": {
+        "name": "United States",
+        "lat": 39.83,
+        "lon": -98.58
+      },
+      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/bat-palestine-museum.jpg",
+      "firstSeenAt": "2026-12-25T22:47:17.610Z",
+      "isNew": true,
+      "score": 88
     }
   ]
 }
