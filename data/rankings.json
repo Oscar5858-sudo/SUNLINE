@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T13:11:07.340Z",
-  "totalStoriesCounted": 63,
+  "updated": "2026-12-26T18:27:55.800Z",
+  "totalStoriesCounted": 65,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -64,7 +64,9 @@
     "s-ae257c61",
     "s-5155d07b",
     "s-11c75271",
-    "s-91112cea"
+    "s-91112cea",
+    "s-379b1c35",
+    "s-33dade40"
   ],
   "countries": [
     {
@@ -80,12 +82,12 @@
     {
       "country": "India",
       "region": "Asia-Pacific",
-      "totalScore": 964,
-      "count": 11,
+      "totalScore": 1050,
+      "count": 12,
       "maxScore": 95,
       "minYear": 2017,
       "maxYear": 2026,
-      "avgScore": 87.6
+      "avgScore": 87.5
     },
     {
       "country": "China",
@@ -240,6 +242,16 @@
     {
       "country": "Colombia",
       "region": "Global",
+      "totalScore": 85,
+      "count": 1,
+      "maxScore": 85,
+      "minYear": 2026,
+      "maxYear": 2026,
+      "avgScore": 85
+    },
+    {
+      "country": "South Africa",
+      "region": "Africa",
       "totalScore": 85,
       "count": 1,
       "maxScore": 85,
