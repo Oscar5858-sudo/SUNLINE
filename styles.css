@@ -283,9 +283,6 @@ body.webgl-fallback #bgCanvas {
 }
 
 .topbar-action {
-  display: flex;
-  align-items: center;
-  gap: 8px;
   flex-shrink: 0;
 }
 
