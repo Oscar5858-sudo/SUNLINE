@@ -29,7 +29,7 @@ const FEEDS = [
   { name: 'Reasons to be Cheerful', url: 'https://reasonstobecheerful.world/feed/', trust: 26, curated: true },
   { name: 'Good Good Good', url: 'https://www.goodgoodgood.co/articles/rss.xml', trust: 25, curated: true },
   { name: 'The Optimist Daily', url: 'https://www.optimistdaily.com/feed/', trust: 24, curated: true },
-  { name: 'Positive News', url: 'https://www.positive.news/feed/', trust: 26, curated: true },
+  { name: 'Positive News', url: 'https://news.google.com/rss/search?q=site%3Apositive.news&hl=en-US&gl=US&ceid=US%3Aen', trust: 26, curated: true },
   { name: 'The Better India', url: 'https://www.thebetterindia.com/feed/', trust: 24, curated: true },
   { name: 'Our World in Data', url: 'https://ourworldindata.org/atom.xml', trust: 27, curated: true },
   { name: 'ScienceDaily', url: 'https://www.sciencedaily.com/rss/all.xml', trust: 24, curated: false },
