@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blue Sticker Pack — Bounty #1597 Ready</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 16px 56px;
+      background: #1A1B24;
+      color: #F7F8FF;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 18px;
+      color: #8ea0ff;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    h1 {
+      font-size: 1.45rem;
+      margin: 0 0 8px;
+    }
+    p.sub {
+      color: #b7bdd3;
+      font-size: 0.92rem;
+      margin: 0 0 18px;
+      line-height: 1.6;
+    }
+    .hero-pack {
+      background: #232533;
+      border: 1px solid rgba(81, 104, 255, 0.45);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 24px;
+    }
+    .swatches {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 16px;
+      direction: ltr;
+    }
+    .swatch {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 9px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: #14151e;
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+    .dot-brand { background: #5168FF; }
+    .dot-action { background: #465BE0; }
+    .dot-violet { background: #7844D0; }
+    .dot-emerald { background: #10B981; }
+    .dot-gold { background: #BF8400; }
+    .dot-ink { background: #1A1B24; border: 1px solid rgba(255,255,255,0.35); }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .cta-row-tight {
+      margin-bottom: 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .card {
+      background: #141621;
+      border: 1px solid rgba(186, 214, 240, 0.18);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .checker {
+      background-color: #2a2d3d;
+      background-image:
+        linear-gradient(45deg, #1e202c 25%, transparent 25%),
+        linear-gradient(-45deg, #1e202c 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #1e202c 75%),
+        linear-gradient(-45deg, transparent 75%, #1e202c 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+    }
+    .card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+    }
+    .card img.cover {
+      object-fit: cover;
+    }
+    .info {
+      padding: 12px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .info h2 {
+      font-size: 0.94rem;
+      margin: 0;
+    }
+    .meta {
+      font-size: 0.78rem;
+      color: #a6b0ca;
+      margin: 0;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+    }
+    a.btn, button.btn {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(186, 214, 240, 0.28);
+      color: #F7F8FF;
+      background: #23283d;
+      cursor: pointer;
+    }
+    a.btn-primary, button.btn-primary {
+      background: #5168FF;
+      color: #FFFFFF;
+      border-color: #5168FF;
+    }
+    a.btn-emerald {
+      background: #047857;
+      color: #FFFFFF;
+      border-color: #047857;
+    }
+    .claim-box {
+      background: #141621;
+      border: 1px solid rgba(186, 214, 240, 0.18);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 18px;
+    }
+    .claim-box h3 {
+      font-size: 0.95rem;
+      margin: 0 0 8px;
+    }
+    pre {
+      margin: 0 0 10px;
+      padding: 12px;
+      border-radius: 8px;
+      background: #0d0e15;
+      color: #e4e8f7;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      direction: ltr;
+      text-align: left;
+      overflow-x: auto;
+    }
+    .section-title {
+      font-size: 1.05rem;
+      color: #BF8400;
+      margin: 30px 0 14px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(186, 214, 240, 0.16);
+    }
+    .toast {
+      font-size: 0.82rem;
+      color: #10B981;
+      margin-inline-start: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">← بازگشت به سایت SUNLINE</a>
+    <h1>پکیج نهایی ۴تایی استیکر Blue — آماده کلیم بانتی #1597</h1>
+    <p class="sub">
+      ۳ استیکر اصلی خودتان بدون هیچ تغییری در طرح + استیکر چهارم (<strong>تومار طولانی — Skeptical</strong>) منطبق با گاید و پالت رسمی
+      <strong>mentalwealthacademy.world/style-guide</strong> (چشم‌های بیضی ساده، خطوط تیره، رنگ‌آمیزی تخت و پس‌زمینه PNG کاملاً شفاف ۱۰۲۴×۱۰۲۴).
+    </p>
+
+    <div class="hero-pack">
+      <div class="swatches" aria-label="Official Mental Wealth Academy Palette">
+        <span class="swatch"><span class="dot dot-brand"></span>#5168FF</span>
+        <span class="swatch"><span class="dot dot-action"></span>#465BE0</span>
+        <span class="swatch"><span class="dot dot-violet"></span>#7844D0</span>
+        <span class="swatch"><span class="dot dot-emerald"></span>#10B981</span>
+        <span class="swatch"><span class="dot dot-gold"></span>#BF8400</span>
+        <span class="swatch"><span class="dot dot-ink"></span>#1A1B24</span>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./assets/stickers/poidh-1597-blue-stickers.zip" download="poidh-1597-blue-stickers.zip">دانلود کل پکیج (ZIP آماده گیت‌هاب)</a>
+        <a class="btn btn-emerald" href="./assets/stickers/pack/blue-sticker-pack-sheet.png" download="blue-sticker-pack-sheet.png">دانلود شیت شفاف 2048×2048</a>
+        <a class="btn" href="./assets/stickers/pack/blue-sticker-pack-preview-dark.png" download="blue-sticker-pack-preview-dark.png">دانلود پیش‌نمایش تیره (برای Farcaster)</a>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <img class="cover" src="./assets/stickers/pack/blue-sticker-pack-preview-dark.png" alt="4-piece Blue sticker pack dark preview" referrerpolicy="no-referrer">
+          <div class="info">
+            <h2>پیش‌نمایش روی پس‌زمینه تیره (#1A1B24)</h2>
+            <p class="meta">پیشنهادی برای پیوست مستقیم به پست Farcaster و کلیم poidh</p>
+          </div>
+        </div>
+        <div class="card">
+          <img class="cover" src="./assets/stickers/pack/blue-sticker-pack-preview-light.png" alt="4-piece Blue sticker pack light preview" referrerpolicy="no-referrer">
+          <div class="info">
+            <h2>پیش‌نمایش روی بوم روشن (#F7F8FF)</h2>
+            <p class="meta">تأیید برش شفاف تمیز بدون هاله سبز یا حفره داخل لباس</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="checker">
+            <img src="./assets/stickers/pack/01-thinking.png" alt="01 Thinking transparent PNG" referrerpolicy="no-referrer">
+          </div>
+          <div class="info">
+            <h2>1. Thinking</h2>
+            <p class="meta">استیکر اصلی خودتان — PNG شفاف</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="./assets/stickers/pack/01-thinking.png" download="01-thinking.png">دانلود PNG</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="checker">
+            <img src="./assets/stickers/pack/02-celebrating.png" alt="02 Celebrating transparent PNG" referrerpolicy="no-referrer">
+          </div>
+          <div class="info">
+            <h2>2. Celebrating</h2>
+            <p class="meta">استیکر اصلی خودتان — PNG شفاف</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="./assets/stickers/pack/02-celebrating.png" download="02-celebrating.png">دانلود PNG</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="checker">
+            <img src="./assets/stickers/pack/03-skeptical.png" alt="03 Skeptical transparent PNG" referrerpolicy="no-referrer">
+          </div>
+          <div class="info">
+            <h2>3. Skeptical (تومار)</h2>
+            <p class="meta">طبق گاید رسمی Blue — PNG شفاف</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="./assets/stickers/pack/03-skeptical.png" download="03-skeptical.png">دانلود PNG</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="checker">
+            <img src="./assets/stickers/pack/04-cozy.png" alt="04 Cozy transparent PNG" referrerpolicy="no-referrer">
+          </div>
+          <div class="info">
+            <h2>4. Cozy</h2>
+            <p class="meta">استیکر اصلی خودتان — PNG شفاف</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="./assets/stickers/pack/04-cozy.png" download="04-cozy.png">دانلود PNG</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="claim-box">
+        <h3>متن آماده برای کلیم در poidh و پست Farcaster</h3>
+        <pre id="claimText">Blue 4-Piece Transparent Reaction Sticker Pack (Thinking, Celebrating, Skeptical, Cozy)
+
+4-piece transparent PNG reaction sticker pack starring Blue for Mental Wealth Academy: Thinking, Celebrating, Skeptical (checking an endless receipt scroll), and Cozy.
+
+- Follows the official Mental Wealth Academy style guide (https://mentalwealthacademy.world/style-guide) and palette tokens: Academy Blue (#5168FF), Action Blue (#465BE0), Study Violet (#7844D0), Growth Emerald (#10B981), Gold (#BF8400), and Ink (#1A1B24)
+- Skeptical sticker uses Blue's official dark vertical oval eyes, flat pink cheek ovals, clean dark outlines, and flat cel shading
+- Full pack (4 transparent 1024x1024 PNGs + 2048x2048 sheet + untouched originals):
+  https://github.com/Oscar5858-sudo/SUNLINE/tree/main/poidh-1597-blue-stickers
+
+Direct transparent PNGs:
+- Thinking: https://raw.githubusercontent.com/Oscar5858-sudo/SUNLINE/main/poidh-1597-blue-stickers/stickers/01-thinking.png
+- Celebrating: https://raw.githubusercontent.com/Oscar5858-sudo/SUNLINE/main/poidh-1597-blue-stickers/stickers/02-celebrating.png
+- Skeptical: https://raw.githubusercontent.com/Oscar5858-sudo/SUNLINE/main/poidh-1597-blue-stickers/stickers/03-skeptical.png
+- Cozy: https://raw.githubusercontent.com/Oscar5858-sudo/SUNLINE/main/poidh-1597-blue-stickers/stickers/04-cozy.png
+- 2048x2048 Sheet: https://raw.githubusercontent.com/Oscar5858-sudo/SUNLINE/main/poidh-1597-blue-stickers/blue-sticker-pack-sheet.png
+
+Farcaster cast: &lt;PASTE_YOUR_FARCASTER_CAST_LINK_HERE&gt;</pre>
+        <div class="cta-row cta-row-tight">
+          <button id="copyClaimBtn" class="btn btn-primary" type="button">کپی متن کلیم</button>
+          <span id="copyMsg" class="toast"></span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">سایر اتودهای قبلی (برای مقایسه)</h2>
+    <div class="grid">
+      <div class="card">
+        <img class="cover" src="./assets/stickers/blue-skeptical-meter.jpg" alt="Blue holding DANGER gauge meter" referrerpolicy="no-referrer">
+        <div class="info">
+          <h2>عقربهٔ هشدار DANGER</h2>
+          <div class="actions">
+            <a class="btn" href="./assets/stickers/blue-skeptical-meter.jpg" download="blue-skeptical-meter.jpg">دانلود</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="cover" src="./assets/stickers/blue-skeptical-buttons.jpg" alt="Blue hesitating between buttons" referrerpolicy="no-referrer">
+        <div class="info">
+          <h2>دوراهی تیک یا ضربدر</h2>
+          <div class="actions">
+            <a class="btn" href="./assets/stickers/blue-skeptical-buttons.jpg" download="blue-skeptical-buttons.jpg">دانلود</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="cover" src="./assets/stickers/blue-surprise-shock.jpg" alt="Blue shocked reaction" referrerpolicy="no-referrer">
+        <div class="info">
+          <h2>تعجب و شوک لحظه‌ای</h2>
+          <div class="actions">
+            <a class="btn" href="./assets/stickers/blue-surprise-shock.jpg" download="blue-surprise-shock.jpg">دانلود</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="cover" src="./assets/stickers/blue-skeptical-source.jpg" alt="Blue SOURCE sticky note" referrerpolicy="no-referrer">
+        <div class="info">
+          <h2>برچسب SOURCE? روی شیشه</h2>
+          <div class="actions">
+            <a class="btn" href="./assets/stickers/blue-skeptical-source.jpg" download="blue-skeptical-source.jpg">دانلود</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="cover" src="./assets/stickers/blue-skeptical-radar.jpg" alt="Blue elf ear radar" referrerpolicy="no-referrer">
+        <div class="info">
+          <h2>گوش الفی / آنتن رادار</h2>
+          <div class="actions">
+            <a class="btn" href="./assets/stickers/blue-skeptical-radar.jpg" download="blue-skeptical-radar.jpg">دانلود</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="cover" src="./assets/stickers/blue-skeptical-fishy.jpg" alt="Blue clothespin nose" referrerpolicy="no-referrer">
+        <div class="info">
+          <h2>گیره لباس روی بینی</h2>
+          <div class="actions">
+            <a class="btn" href="./assets/stickers/blue-skeptical-fishy.jpg" download="blue-skeptical-fishy.jpg">دانلود</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const btn = document.getElementById('copyClaimBtn');
+    const txt = document.getElementById('claimText');
+    const msg = document.getElementById('copyMsg');
+    if (btn && txt) {
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(txt.textContent.trim());
+          msg.textContent = 'متن کپی شد!';
+          setTimeout(() => { msg.textContent = ''; }, 2500);
+        } catch {
+          msg.textContent = 'متن را دستی انتخاب و کپی کنید.';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -161,6 +161,10 @@ async function serveIndexWithOg(req, res) {
 
 app.get('/', serveIndexWithOg);
 app.get('/index.html', serveIndexWithOg);
+app.get(['/stickers', '/stickers.html'], (_req, res) => {
+  res.setHeader('Cache-Control', 'no-cache');
+  res.sendFile(path.join(__dirname, 'stickers.html'));
+});
 
 for (const [route, [file, mime, compressible]] of Object.entries(PUBLIC_FILES)) {
   app.get(route, (req, res) => {

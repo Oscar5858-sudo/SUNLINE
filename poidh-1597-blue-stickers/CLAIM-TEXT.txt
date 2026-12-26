@@ -1,0 +1,32 @@
+=== 1. FARCASTER CAST TEXT ===
+My 4-piece transparent PNG reaction sticker pack starring Blue for Mental Wealth Academy (@poidh Base bounty #1597):
+1) Thinking
+2) Celebrating
+3) Skeptical (checking the endless receipts!)
+4) Cozy
+
+Built with the official Academy palette (#5168FF, #465BE0, #7844D0, #10B981, #BF8400, #1A1B24) and Blue model sheet rules.
+Transparent 1024x1024 PNGs + 2048x2048 sheet + originals:
+https://github.com/Oscar5858-sudo/SUNLINE/tree/main/poidh-1597-blue-stickers
+
+
+=== 2. POIDH CLAIM TITLE ===
+Blue 4-Piece Transparent Reaction Sticker Pack (Thinking, Celebrating, Skeptical, Cozy)
+
+
+=== 3. POIDH CLAIM DESCRIPTION ===
+4-piece transparent PNG reaction sticker pack starring Blue for Mental Wealth Academy: Thinking, Celebrating, Skeptical (checking an endless receipt scroll), and Cozy.
+
+- Follows the official Mental Wealth Academy style guide (https://mentalwealthacademy.world/style-guide) and palette tokens: Academy Blue (#5168FF), Action Blue (#465BE0), Study Violet (#7844D0), Growth Emerald (#10B981), Gold (#BF8400), and Ink (#1A1B24)
+- Skeptical sticker uses Blue's official dark vertical oval eyes, flat pink cheek ovals, clean dark outlines, and flat cel shading
+- Full repo folder (4 transparent 1024x1024 PNGs + 2048x2048 sheet + untouched originals):
+  https://github.com/Oscar5858-sudo/SUNLINE/tree/main/poidh-1597-blue-stickers
+
+Direct transparent PNGs:
+- Thinking: https://raw.githubusercontent.com/Oscar5858-sudo/SUNLINE/main/poidh-1597-blue-stickers/stickers/01-thinking.png
+- Celebrating: https://raw.githubusercontent.com/Oscar5858-sudo/SUNLINE/main/poidh-1597-blue-stickers/stickers/02-celebrating.png
+- Skeptical: https://raw.githubusercontent.com/Oscar5858-sudo/SUNLINE/main/poidh-1597-blue-stickers/stickers/03-skeptical.png
+- Cozy: https://raw.githubusercontent.com/Oscar5858-sudo/SUNLINE/main/poidh-1597-blue-stickers/stickers/04-cozy.png
+- 2048x2048 Sheet: https://raw.githubusercontent.com/Oscar5858-sudo/SUNLINE/main/poidh-1597-blue-stickers/blue-sticker-pack-sheet.png
+
+Farcaster cast: <PASTE_YOUR_FARCASTER_CAST_LINK_HERE>
