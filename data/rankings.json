@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T18:27:55.800Z",
-  "totalStoriesCounted": 65,
+  "updated": "2026-12-27T00:34:47.564Z",
+  "totalStoriesCounted": 66,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -66,14 +66,15 @@
     "s-11c75271",
     "s-91112cea",
     "s-379b1c35",
-    "s-33dade40"
+    "s-33dade40",
+    "s-144a8a22"
   ],
   "countries": [
     {
       "country": "United States",
       "region": "Americas",
-      "totalScore": 2661,
-      "count": 30,
+      "totalScore": 2749,
+      "count": 31,
       "maxScore": 99,
       "minYear": 2006,
       "maxYear": 2026,
