@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T21:52:36.066Z",
-  "totalStoriesCounted": 71,
+  "updated": "2026-12-28T04:38:48.754Z",
+  "totalStoriesCounted": 73,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -72,18 +72,20 @@
     "s-da6fe778",
     "s-53a95201",
     "s-ad4b2a0c",
-    "s-43c6a5bd"
+    "s-43c6a5bd",
+    "s-dcb67a55",
+    "s-32aaec0e"
   ],
   "countries": [
     {
       "country": "United States",
       "region": "Americas",
-      "totalScore": 3014,
-      "count": 34,
+      "totalScore": 3103,
+      "count": 35,
       "maxScore": 99,
       "minYear": 2006,
       "maxYear": 2026,
-      "avgScore": 88.6
+      "avgScore": 88.7
     },
     {
       "country": "India",
@@ -108,12 +110,12 @@
     {
       "country": "United Kingdom",
       "region": "Europe",
-      "totalScore": 187,
-      "count": 2,
+      "totalScore": 272,
+      "count": 3,
       "maxScore": 98,
       "minYear": 2024,
       "maxYear": 2026,
-      "avgScore": 93.5
+      "avgScore": 90.7
     },
     {
       "country": "French Guiana",
