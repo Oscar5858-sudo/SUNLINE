@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T04:38:48.754Z",
-  "totalStoriesCounted": 73,
+  "updated": "2026-12-28T15:30:27.361Z",
+  "totalStoriesCounted": 83,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -74,24 +74,34 @@
     "s-ad4b2a0c",
     "s-43c6a5bd",
     "s-dcb67a55",
-    "s-32aaec0e"
+    "s-32aaec0e",
+    "s-ce054c20",
+    "s-590150f6",
+    "s-081a1350",
+    "s-642c7b23",
+    "s-b6a67c68",
+    "s-b4dbaf93",
+    "s-4331b125",
+    "s-da575e87",
+    "s-0a71200f",
+    "s-c97837e2"
   ],
   "countries": [
     {
       "country": "United States",
       "region": "Americas",
-      "totalScore": 3103,
-      "count": 35,
+      "totalScore": 3278,
+      "count": 37,
       "maxScore": 99,
       "minYear": 2006,
       "maxYear": 2026,
-      "avgScore": 88.7
+      "avgScore": 88.6
     },
     {
       "country": "India",
       "region": "Asia-Pacific",
-      "totalScore": 1222,
-      "count": 14,
+      "totalScore": 1397,
+      "count": 16,
       "maxScore": 95,
       "minYear": 2017,
       "maxYear": 2026,
@@ -100,22 +110,42 @@
     {
       "country": "China",
       "region": "Asia-Pacific",
-      "totalScore": 284,
-      "count": 3,
+      "totalScore": 370,
+      "count": 4,
       "maxScore": 95,
       "minYear": 2016,
-      "maxYear": 2025,
-      "avgScore": 94.7
+      "maxYear": 2026,
+      "avgScore": 92.5
     },
     {
       "country": "United Kingdom",
       "region": "Europe",
-      "totalScore": 272,
-      "count": 3,
+      "totalScore": 357,
+      "count": 4,
       "maxScore": 98,
       "minYear": 2024,
       "maxYear": 2026,
-      "avgScore": 90.7
+      "avgScore": 89.3
+    },
+    {
+      "country": "Netherlands",
+      "region": "Europe",
+      "totalScore": 268,
+      "count": 3,
+      "maxScore": 93,
+      "minYear": 2018,
+      "maxYear": 2026,
+      "avgScore": 89.3
+    },
+    {
+      "country": "Australia",
+      "region": "Asia-Pacific",
+      "totalScore": 177,
+      "count": 2,
+      "maxScore": 89,
+      "minYear": 2026,
+      "maxYear": 2026,
+      "avgScore": 88.5
     },
     {
       "country": "French Guiana",
@@ -208,16 +238,6 @@
       "avgScore": 94
     },
     {
-      "country": "Netherlands",
-      "region": "Europe",
-      "totalScore": 93,
-      "count": 1,
-      "maxScore": 93,
-      "minYear": 2018,
-      "maxYear": 2018,
-      "avgScore": 93
-    },
-    {
       "country": "Thailand",
       "region": "Asia-Pacific",
       "totalScore": 92,
@@ -238,14 +258,14 @@
       "avgScore": 90
     },
     {
-      "country": "Australia",
-      "region": "Asia-Pacific",
-      "totalScore": 88,
+      "country": "Mexico",
+      "region": "Americas",
+      "totalScore": 86,
       "count": 1,
-      "maxScore": 88,
+      "maxScore": 86,
       "minYear": 2026,
       "maxYear": 2026,
-      "avgScore": 88
+      "avgScore": 86
     },
     {
       "country": "Colombia",
