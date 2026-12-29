@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T14:29:44.345Z",
-  "totalStoriesCounted": 94,
+  "updated": "2026-12-29T23:02:30.295Z",
+  "totalStoriesCounted": 96,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -95,7 +95,9 @@
     "s-e063b707",
     "s-16053f60",
     "s-d3411002",
-    "s-fc3c0482"
+    "s-fc3c0482",
+    "s-10847faa",
+    "s-f5b56157"
   ],
   "countries": [
     {
@@ -149,6 +151,16 @@
       "avgScore": 89.3
     },
     {
+      "country": "South Korea",
+      "region": "Asia-Pacific",
+      "totalScore": 259,
+      "count": 3,
+      "maxScore": 89,
+      "minYear": 2026,
+      "maxYear": 2026,
+      "avgScore": 86.3
+    },
+    {
       "country": "France",
       "region": "Europe",
       "totalScore": 186,
@@ -167,16 +179,6 @@
       "minYear": 2026,
       "maxYear": 2026,
       "avgScore": 88.5
-    },
-    {
-      "country": "South Korea",
-      "region": "Asia-Pacific",
-      "totalScore": 174,
-      "count": 2,
-      "maxScore": 89,
-      "minYear": 2026,
-      "maxYear": 2026,
-      "avgScore": 87
     },
     {
       "country": "French Guiana",
@@ -301,6 +303,16 @@
     {
       "country": "South Africa",
       "region": "Africa",
+      "totalScore": 85,
+      "count": 1,
+      "maxScore": 85,
+      "minYear": 2026,
+      "maxYear": 2026,
+      "avgScore": 85
+    },
+    {
+      "country": "Vietnam",
+      "region": "Asia-Pacific",
       "totalScore": 85,
       "count": 1,
       "maxScore": 85,
