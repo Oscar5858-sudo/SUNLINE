@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T01:27:53.563Z",
-  "totalStoriesCounted": 86,
+  "updated": "2026-12-29T14:29:44.345Z",
+  "totalStoriesCounted": 94,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -87,14 +87,22 @@
     "s-c97837e2",
     "s-01733e69",
     "s-1614abfe",
-    "s-69794fab"
+    "s-69794fab",
+    "s-494e8645",
+    "s-73c8038c",
+    "s-96bc855e",
+    "s-46a6f093",
+    "s-e063b707",
+    "s-16053f60",
+    "s-d3411002",
+    "s-fc3c0482"
   ],
   "countries": [
     {
       "country": "United States",
       "region": "Americas",
-      "totalScore": 3365,
-      "count": 38,
+      "totalScore": 3545,
+      "count": 40,
       "maxScore": 99,
       "minYear": 2006,
       "maxYear": 2026,
@@ -103,12 +111,12 @@
     {
       "country": "India",
       "region": "Asia-Pacific",
-      "totalScore": 1397,
-      "count": 16,
+      "totalScore": 1740,
+      "count": 20,
       "maxScore": 95,
       "minYear": 2017,
       "maxYear": 2026,
-      "avgScore": 87.3
+      "avgScore": 87
     },
     {
       "country": "China",
@@ -141,6 +149,16 @@
       "avgScore": 89.3
     },
     {
+      "country": "France",
+      "region": "Europe",
+      "totalScore": 186,
+      "count": 2,
+      "maxScore": 97,
+      "minYear": 2015,
+      "maxYear": 2026,
+      "avgScore": 93
+    },
+    {
       "country": "Australia",
       "region": "Asia-Pacific",
       "totalScore": 177,
@@ -149,6 +167,16 @@
       "minYear": 2026,
       "maxYear": 2026,
       "avgScore": 88.5
+    },
+    {
+      "country": "South Korea",
+      "region": "Asia-Pacific",
+      "totalScore": 174,
+      "count": 2,
+      "maxScore": 89,
+      "minYear": 2026,
+      "maxYear": 2026,
+      "avgScore": 87
     },
     {
       "country": "French Guiana",
@@ -189,16 +217,6 @@
       "minYear": 2021,
       "maxYear": 2021,
       "avgScore": 98
-    },
-    {
-      "country": "France",
-      "region": "Europe",
-      "totalScore": 97,
-      "count": 1,
-      "maxScore": 97,
-      "minYear": 2015,
-      "maxYear": 2015,
-      "avgScore": 97
     },
     {
       "country": "Norway",
@@ -283,16 +301,6 @@
     {
       "country": "South Africa",
       "region": "Africa",
-      "totalScore": 85,
-      "count": 1,
-      "maxScore": 85,
-      "minYear": 2026,
-      "maxYear": 2026,
-      "avgScore": 85
-    },
-    {
-      "country": "South Korea",
-      "region": "Asia-Pacific",
       "totalScore": 85,
       "count": 1,
       "maxScore": 85,
