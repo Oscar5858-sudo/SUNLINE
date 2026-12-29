@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28T15:30:27.361Z",
+  "updated": "2026-12-29T01:27:53.563Z",
   "bounty": "https://poidh.xyz/base/bounty/1627",
   "stats": {
     "fetched": 415,
     "verified": 48,
-    "rejected": 56,
-    "newCount": 14,
-    "locatedCount": 30,
+    "rejected": 55,
+    "newCount": 10,
+    "locatedCount": 28,
     "imageCount": 45,
     "sourcesActive": [
       "Good News Network",
@@ -21,20 +21,20 @@
       "ESA Space"
     ],
     "regionCounts": {
-      "Americas": 12,
+      "Americas": 10,
       "Europe": 5,
-      "Africa": 1,
-      "Asia-Pacific": 7,
-      "Global": 23
+      "Africa": 0,
+      "Asia-Pacific": 8,
+      "Global": 25
     },
     "categoryCounts": {
-      "Space": 4,
-      "Health": 7,
-      "Community": 20,
-      "Wildlife": 4,
-      "Climate": 5,
+      "Space": 3,
+      "Culture": 3,
+      "Health": 9,
+      "Community": 18,
       "Science": 6,
-      "Culture": 2
+      "Wildlife": 4,
+      "Climate": 5
     }
   },
   "rejectedSample": [
@@ -77,6 +77,11 @@
       "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
       "source": "ScienceDaily",
       "reason": "Headline keyword: \"tsunami\""
+    },
+    {
+      "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
+      "source": "ScienceDaily",
+      "reason": "Headline keyword: \"deaths\""
     },
     {
       "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
@@ -139,34 +144,29 @@
       "reason": "Outside constructive signal filter"
     },
     {
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "source": "ScienceDaily",
+      "reason": "Outside constructive signal filter"
+    },
+    {
       "title": "Blocking just one protein supercharges the immune system against cancer",
       "source": "ScienceDaily",
       "reason": "Outside constructive signal filter"
     },
     {
-      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-      "source": "ScienceDaily",
-      "reason": "Outside constructive signal filter"
-    },
-    {
-      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
-      "source": "ScienceDaily",
-      "reason": "Outside constructive signal filter"
-    },
-    {
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
       "source": "ScienceDaily",
       "reason": "Outside constructive signal filter"
     }
   ],
   "stories": [
     {
-      "id": "s-ce054c20",
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "id": "s-01733e69",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
       "source": "NASA",
-      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA's James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here",
-      "date": "2026-12-28T15:13:01.000Z",
+      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Tre",
+      "date": "2026-12-28T20:58:44.000Z",
       "category": "Space",
       "region": "Americas",
       "location": {
@@ -174,29 +174,59 @@
         "lat": 38.88,
         "lon": -77.02
       },
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
-      "firstSeenAt": "2026-12-28T15:30:27.361Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
+      "isNew": true,
+      "score": 87
+    },
+    {
+      "id": "s-1614abfe",
+      "title": "A beloved Chinatown noodle house closed its doors ahead of its 100-year anniversary. It was revived as a mahjong club",
+      "url": "https://www.goodgoodgood.co/articles/chinese-noodle-house-mahjong-club",
+      "source": "Good Good Good",
+      "summary": "In San Luis Obispo’s Chinatown in California, Mee Heng Low was a beloved noodle house in the community for nearly a century.",
+      "date": "2026-12-28T22:03:00.000Z",
+      "category": "Culture",
+      "region": "Americas",
+      "location": {
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
+      },
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b32da8ffa37b64381d1a81c_6b32da8dc9ea00f6c1938274_chinese-noodle-house-mahjong-club-featured-2.webp",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
       "isNew": true,
       "score": 90
     },
     {
-      "id": "s-590150f6",
-      "title": "Before You Plan Your Best Year Yet, How Is Your Mental Health Doing?",
-      "url": "https://thebetterindia.com/health-care/mental-health-checklist-new-year-2027-psychologist-tips-12944121",
-      "source": "The Better India",
-      "summary": "The countdown to 2027 comes with a familiar ritual. We make lists of everything we want to change: the weight we want to lose, the money we want to save, the job we want to land, the relationships we want to fix and the habits we promise to leave behind. But somewhere between cre",
-      "date": "2026-12-28T11:30:37.000Z",
+      "id": "s-c2eaf177",
+      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "source": "ScienceDaily",
+      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+      "date": "2026-12-28T17:07:57.000Z",
       "category": "Health",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/1-2026-12-24-15-31-47.png",
-      "firstSeenAt": "2026-12-28T15:30:27.361Z",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/senior-woman-outdoors-meditation.webp",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
       "isNew": true,
-      "score": 89
+      "score": 86
+    },
+    {
+      "id": "s-24b22753",
+      "title": "2026 was filled with a whole lot of good news — these were your top stories of the year",
+      "url": "https://www.goodgoodgood.co/articles/top-good-news-stories-2026",
+      "source": "Good Good Good",
+      "summary": "From the planet to animals, and neighbors doing good — these were your favorite good news stories from 2026.",
+      "date": "2026-12-28T15:44:00.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6ad666a6461776beb178f0d0_6abd690652f71d0bb969fbd6_san-antonio-wildlife-crossing-phil-hardberger-park.jpeg",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
+      "isNew": true,
+      "score": 83
     },
     {
       "id": "s-081a1350",
@@ -214,6 +244,104 @@
       },
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/feature-66-2026-12-24-16-46-38.png",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-69794fab",
+      "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+      "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+      "source": "Good News Network",
+      "summary": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient's radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and south",
+      "date": "2026-12-28T20:30:32.000Z",
+      "category": "Health",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-photon-counting-CT-machine-can-reveal.jpg",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
+      "isNew": true,
+      "score": 85
+    },
+    {
+      "id": "s-ce054c20",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "source": "NASA",
+      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA's James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here",
+      "date": "2026-12-28T15:13:01.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
+      "firstSeenAt": "2026-12-28T15:30:27.361Z",
+      "isNew": false,
+      "score": 90
+    },
+    {
+      "id": "s-4dfd41c7",
+      "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+      "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+      "source": "Good News Network",
+      "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country's recorded history. Nearly 1 in 3 Americans gave their time to help others, whether at food banks, ",
+      "date": "2026-12-28T16:30:32.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
+      "isNew": true,
+      "score": 88
+    },
+    {
+      "id": "s-a5c67eb8",
+      "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+      "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+      "source": "Good News Network",
+      "summary": "\"I could have been Jack the Ripper and she was getting in,” said the motorist who saved a woman and her dog from an impending coyote attack. A suburb in Washington state was the stage for what could have been a tragedy red in tooth and claw, as one of Rose Adams' neighbors found ",
+      "date": "2026-12-28T14:00:08.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-30.jpg",
+      "firstSeenAt": "2026-12-28T15:30:27.361Z",
+      "isNew": false,
+      "score": 91
+    },
+    {
+      "id": "s-8d633bdd",
+      "title": "A common mineral may hold the key to shutting down gut inflammation",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+      "source": "ScienceDaily",
+      "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory con",
+      "date": "2026-12-28T15:23:23.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
+      "isNew": true,
+      "score": 92
+    },
+    {
+      "id": "s-d26cb113",
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "source": "ScienceDaily",
+      "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
+      "date": "2026-12-28T10:42:26.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
       "isNew": true,
       "score": 86
     },
@@ -229,8 +357,27 @@
       "location": null,
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/28/kashmir-snowfall-for-crops-2026-12-28-16-29-22.png",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": true,
+      "isNew": false,
       "score": 89
+    },
+    {
+      "id": "s-b4dbaf93",
+      "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+      "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+      "source": "Good News Network",
+      "summary": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other \"lost\" waterways in the UK capital. Completed in 2016, the project restored around 500 yards of a tributary of Pymm",
+      "date": "2026-12-28T12:30:19.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "London, UK",
+        "lat": 51.51,
+        "lon": -0.13
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Londons-River-Fleet-passing-under-Saffron-Hill-credit-Z22-CC-4.0.-BY-SA.jpg",
+      "firstSeenAt": "2026-12-28T15:30:27.361Z",
+      "isNew": false,
+      "score": 85
     },
     {
       "id": "s-72b68b73",
@@ -244,22 +391,26 @@
       "location": null,
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/household-items-for-gardening-2026-12-24-15-03-57.jpg",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": true,
+      "isNew": false,
       "score": 79
     },
     {
-      "id": "s-d7c25da9",
-      "title": "This Pavilion Made From 10,000 Waste Phone Screens Has a Message Every Parent Needs to Hear",
-      "url": "https://thebetterindia.com/culture/udan-khatola-discarded-phone-screens-childhood-doomscrolling-12940217",
+      "id": "s-590150f6",
+      "title": "Before You Plan Your Best Year Yet, How Is Your Mental Health Doing?",
+      "url": "https://thebetterindia.com/health-care/mental-health-checklist-new-year-2027-psychologist-tips-12944121",
       "source": "The Better India",
-      "summary": "A child scrolling through social media today might encounter a video of a birthday party, a dancing cat, a school friend and, seconds later, footage of a bombed neighbourhood or an injured child in a war zone. There is little warning before one world gives way to another, and oft",
-      "date": "2026-12-28T06:46:36.000Z",
-      "category": "Wildlife",
-      "region": "Global",
-      "location": null,
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-17-12-47.png",
+      "summary": "The countdown to 2027 comes with a familiar ritual. We make lists of everything we want to change: the weight we want to lose, the money we want to save, the job we want to land, the relationships we want to fix and the habits we promise to leave behind. But somewhere between cre",
+      "date": "2026-12-28T11:30:37.000Z",
+      "category": "Health",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/1-2026-12-24-15-31-47.png",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": true,
+      "isNew": false,
       "score": 89
     },
     {
@@ -278,7 +429,7 @@
       },
       "image": "https://www.optimistdaily.com/wp-content/uploads/8-8.png",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": true,
+      "isNew": false,
       "score": 86
     },
     {
@@ -301,19 +452,53 @@
       "score": 89
     },
     {
-      "id": "s-a5c67eb8",
-      "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
-      "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
-      "source": "Good News Network",
-      "summary": "\"I could have been Jack the Ripper and she was getting in,” said the motorist who saved a woman and her dog from an impending coyote attack. A suburb in Washington state was the stage for what could have been a tragedy red in tooth and claw, as one of Rose Adams' neighbors found ",
-      "date": "2026-12-28T14:00:08.000Z",
+      "id": "s-d7c25da9",
+      "title": "This Pavilion Made From 10,000 Waste Phone Screens Has a Message Every Parent Needs to Hear",
+      "url": "https://thebetterindia.com/culture/udan-khatola-discarded-phone-screens-childhood-doomscrolling-12940217",
+      "source": "The Better India",
+      "summary": "A child scrolling through social media today might encounter a video of a birthday party, a dancing cat, a school friend and, seconds later, footage of a bombed neighbourhood or an injured child in a war zone. There is little warning before one world gives way to another, and oft",
+      "date": "2026-12-28T06:46:36.000Z",
       "category": "Wildlife",
       "region": "Global",
       "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-30.jpg",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-17-12-47.png",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
+      "isNew": false,
+      "score": 89
+    },
+    {
+      "id": "s-7aff4c39",
+      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
+      "date": "2026-12-28T01:38:02.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/abstract-atomic-material-quantum-magnetism.webp",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
       "isNew": true,
-      "score": 91
+      "score": 86
+    },
+    {
+      "id": "s-0a71200f",
+      "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
+      "url": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rare",
+      "date": "2026-12-28T00:00:24.000Z",
+      "category": "Climate",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-2.png",
+      "firstSeenAt": "2026-12-28T15:30:27.361Z",
+      "isNew": false,
+      "score": 86
     },
     {
       "id": "s-b6a67c68",
@@ -331,27 +516,8 @@
       },
       "image": "https://www.optimistdaily.com/wp-content/uploads/10-9.png",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": true,
+      "isNew": false,
       "score": 89
-    },
-    {
-      "id": "s-b4dbaf93",
-      "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
-      "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
-      "source": "Good News Network",
-      "summary": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other \"lost\" waterways in the UK capital. Completed in 2016, the project restored around 500 yards of a tributary of Pymm",
-      "date": "2026-12-28T12:30:19.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "London, UK",
-        "lat": 51.51,
-        "lon": -0.13
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Londons-River-Fleet-passing-under-Saffron-Hill-credit-Z22-CC-4.0.-BY-SA.jpg",
-      "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": true,
-      "score": 85
     },
     {
       "id": "s-4331b125",
@@ -369,7 +535,7 @@
       },
       "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-25.jpg",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": true,
+      "isNew": false,
       "score": 85
     },
     {
@@ -388,8 +554,27 @@
       },
       "image": "https://www.optimistdaily.com/wp-content/uploads/12-1.png",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": true,
+      "isNew": false,
       "score": 89
+    },
+    {
+      "id": "s-c97837e2",
+      "title": "Mexico's desert ecosystem is healing months after bison reintroduction",
+      "url": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rare",
+      "date": "2026-12-28T00:00:17.000Z",
+      "category": "Community",
+      "region": "Americas",
+      "location": {
+        "name": "Mexico",
+        "lat": 23.63,
+        "lon": -102.55
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-9.png",
+      "firstSeenAt": "2026-12-28T15:30:27.361Z",
+      "isNew": false,
+      "score": 86
     },
     {
       "id": "s-ad4b2a0c",
@@ -411,6 +596,40 @@
       "score": 89
     },
     {
+      "id": "s-5878b062",
+      "title": "LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+      "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+      "source": "Good News Network",
+      "summary": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized swimming pools. The cumulative amount captured between Novembe",
+      "date": "2026-12-27T19:28:23.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Los-Angeles-River-in-Glendale-PUBLIC-DOMAIN.jpeg",
+      "firstSeenAt": "2026-12-27T21:52:36.066Z",
+      "isNew": false,
+      "score": 85
+    },
+    {
+      "id": "s-43c6a5bd",
+      "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+      "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+      "source": "Good News Network",
+      "summary": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago. Covering ​​150 sq.meters, it was discovered in Mieza, inside a royal school that was constructed for Alexander the Great wher",
+      "date": "2026-12-27T16:39:05.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "United States",
+        "lat": 39.83,
+        "lon": -98.58
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Detail-of-a-nymph-from-mosaic-floor-in-Mieza-copyright-Greek-Ministry-of-Culture.jpg",
+      "firstSeenAt": "2026-12-27T21:52:36.066Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
       "id": "s-32aaec0e",
       "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
       "url": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
@@ -430,23 +649,23 @@
       "score": 85
     },
     {
-      "id": "s-0a71200f",
-      "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
-      "url": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rare",
-      "date": "2026-12-28T00:00:24.000Z",
-      "category": "Climate",
-      "region": "Asia-Pacific",
+      "id": "s-da6fe778",
+      "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+      "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+      "source": "Good News Network",
+      "summary": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”. “I can't really explain it, but I said backroads,” Gabby Ryski recalled. And that decision might hav",
+      "date": "2026-12-27T12:21:32.000Z",
+      "category": "Community",
+      "region": "Americas",
       "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
+        "name": "Minnesota, USA",
+        "lat": 46.73,
+        "lon": -94.69
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/11-2.png",
-      "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": true,
-      "score": 86
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/stranded-atop-car-in-lake-by-Gabby-Ryski.jpg",
+      "firstSeenAt": "2026-12-27T12:37:53.161Z",
+      "isNew": false,
+      "score": 88
     },
     {
       "id": "s-53a95201",
@@ -463,6 +682,21 @@
         "lon": 78.96
       },
       "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/22/viral-moments-of-2026-2026-12-22-18-27-59.png",
+      "firstSeenAt": "2026-12-27T21:52:36.066Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-3464be18",
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "source": "ScienceDaily",
+      "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devi",
+      "date": "2026-12-27T11:04:16.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/testing-fire-resistant-material.webp",
       "firstSeenAt": "2026-12-27T21:52:36.066Z",
       "isNew": false,
       "score": 86
@@ -502,59 +736,6 @@
       "score": 86
     },
     {
-      "id": "s-3464be18",
-      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-      "source": "ScienceDaily",
-      "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devi",
-      "date": "2026-12-27T11:04:16.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/testing-fire-resistant-material.webp",
-      "firstSeenAt": "2026-12-27T21:52:36.066Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-c97837e2",
-      "title": "Mexico's desert ecosystem is healing months after bison reintroduction",
-      "url": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rare",
-      "date": "2026-12-28T00:00:17.000Z",
-      "category": "Community",
-      "region": "Americas",
-      "location": {
-        "name": "Mexico",
-        "lat": 23.63,
-        "lon": -102.55
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-9.png",
-      "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": true,
-      "score": 86
-    },
-    {
-      "id": "s-da6fe778",
-      "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-      "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
-      "source": "Good News Network",
-      "summary": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”. “I can't really explain it, but I said backroads,” Gabby Ryski recalled. And that decision might hav",
-      "date": "2026-12-27T12:21:32.000Z",
-      "category": "Community",
-      "region": "Americas",
-      "location": {
-        "name": "Minnesota, USA",
-        "lat": 46.73,
-        "lon": -94.69
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/stranded-atop-car-in-lake-by-Gabby-Ryski.jpg",
-      "firstSeenAt": "2026-12-27T12:37:53.161Z",
-      "isNew": false,
-      "score": 88
-    },
-    {
       "id": "s-cc4d479f",
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
       "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
@@ -585,59 +766,6 @@
       "score": 83
     },
     {
-      "id": "s-f3fbf924",
-      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-      "source": "ScienceDaily",
-      "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic f",
-      "date": "2026-12-25T15:33:18.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": {
-        "name": "United States",
-        "lat": 39.83,
-        "lon": -98.58
-      },
-      "image": "https://www.sciencedaily.com/images/1920/humpback-whale-in-greenland-sea.webp",
-      "firstSeenAt": "2026-12-25T16:56:24.335Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
-      "id": "s-33dade40",
-      "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
-      "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
-      "source": "Good News Network",
-      "summary": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport. Neil Jones won the WPA Blackball World Finals in South Africa on October 28. The 62-year-old former tradesman had less than $20 in his pocket when",
-      "date": "2026-12-26T16:18:55.000Z",
-      "category": "Community",
-      "region": "Africa",
-      "location": {
-        "name": "South Africa",
-        "lat": -30.56,
-        "lon": 22.94
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/billiard-pool-champion-Neil-Jones-by-Tom-Maddick-via-SWNS.jpeg",
-      "firstSeenAt": "2026-12-26T18:27:55.800Z",
-      "isNew": false,
-      "score": 85
-    },
-    {
-      "id": "s-5878b062",
-      "title": "LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
-      "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
-      "source": "Good News Network",
-      "summary": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized swimming pools. The cumulative amount captured between Novembe",
-      "date": "2026-12-27T19:28:23.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Los-Angeles-River-in-Glendale-PUBLIC-DOMAIN.jpeg",
-      "firstSeenAt": "2026-12-27T21:52:36.066Z",
-      "isNew": false,
-      "score": 85
-    },
-    {
       "id": "s-cd77e614",
       "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
       "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
@@ -657,89 +785,36 @@
       "score": 84
     },
     {
-      "id": "s-6608b62d",
-      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
-      "date": "2026-12-24T14:22:59.000Z",
-      "category": "Health",
+      "id": "s-fbbe641c",
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "source": "ESA Space",
+      "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
+      "date": "2026-12-23T09:00:00.000Z",
+      "category": "Climate",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/blood-pressure-measurement-heart-cardiology.webp",
-      "firstSeenAt": "2026-12-24T14:22:59.000Z",
+      "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
       "isNew": false,
-      "score": 86
+      "score": 87
     },
     {
-      "id": "s-14ec0f00",
-      "title": "Scientists discover a surprisingly human trait in baboons",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "id": "s-f3fbf924",
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
       "source": "ScienceDaily",
-      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-      "date": "2026-12-24T10:24:55.000Z",
-      "category": "Wildlife",
+      "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic f",
+      "date": "2026-12-25T15:33:18.000Z",
+      "category": "Science",
       "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
-      "firstSeenAt": "2026-12-24T10:24:55.000Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
-      "id": "s-0092c554",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "source": "NASA",
-      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity ",
-      "date": "2026-12-23T22:42:08.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
-      },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
-      "firstSeenAt": "2026-12-25T23:11:01.989Z",
-      "isNew": false,
-      "score": 84
-    },
-    {
-      "id": "s-43c6a5bd",
-      "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-      "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
-      "source": "Good News Network",
-      "summary": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago. Covering ​​150 sq.meters, it was discovered in Mieza, inside a royal school that was constructed for Alexander the Great wher",
-      "date": "2026-12-27T16:39:05.000Z",
-      "category": "Community",
-      "region": "Europe",
       "location": {
         "name": "United States",
         "lat": 39.83,
         "lon": -98.58
       },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Detail-of-a-nymph-from-mosaic-floor-in-Mieza-copyright-Greek-Ministry-of-Culture.jpg",
-      "firstSeenAt": "2026-12-27T21:52:36.066Z",
-      "isNew": false,
-      "score": 88
-    },
-    {
-      "id": "s-089d5752",
-      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-      "source": "ScienceDaily",
-      "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
-      "date": "2026-12-24T05:33:48.000Z",
-      "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
-      },
-      "image": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
-      "firstSeenAt": "2026-12-24T05:33:48.000Z",
+      "image": "https://www.sciencedaily.com/images/1920/humpback-whale-in-greenland-sea.webp",
+      "firstSeenAt": "2026-12-25T16:56:24.335Z",
       "isNew": false,
       "score": 83
     },
@@ -763,38 +838,19 @@
       "score": 87
     },
     {
-      "id": "s-c1b642f0",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "source": "NASA",
-      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, M",
-      "date": "2026-12-23T17:00:09.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Pasadena, USA",
-        "lat": 34.15,
-        "lon": -118.14
-      },
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-      "firstSeenAt": "2026-12-28T04:38:48.754Z",
-      "isNew": false,
-      "score": 84
-    },
-    {
-      "id": "s-fbbe641c",
-      "title": "Latest updates: BepiColombo's arrival at Mercury",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-      "source": "ESA Space",
-      "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-      "date": "2026-12-23T09:00:00.000Z",
-      "category": "Climate",
+      "id": "s-6608b62d",
+      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+      "date": "2026-12-24T14:22:59.000Z",
+      "category": "Health",
       "region": "Global",
       "location": null,
-      "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "image": "https://www.sciencedaily.com/images/1920/blood-pressure-measurement-heart-cardiology.webp",
+      "firstSeenAt": "2026-12-24T14:22:59.000Z",
       "isNew": false,
-      "score": 87
+      "score": 86
     },
     {
       "id": "s-5c5cad1c",
@@ -810,70 +866,6 @@
       "firstSeenAt": "2026-12-27T21:52:36.066Z",
       "isNew": false,
       "score": 85
-    },
-    {
-      "id": "s-90e114f9",
-      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-      "source": "ScienceDaily",
-      "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventio",
-      "date": "2026-12-23T17:27:40.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/strong-flexible-transparent-wood.webp",
-      "firstSeenAt": "2026-12-25T14:20:02.907Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-9a1bef3e",
-      "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
-      "source": "ScienceDaily",
-      "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
-      "date": "2026-12-23T11:51:31.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/greek-salad-and-olive-oil-mediterranean-diet-sea.webp",
-      "firstSeenAt": "2026-12-25T20:12:27.985Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-309d02f6",
-      "title": "What went right in 2026: the top 24 good news stories of the year - Positive News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPakszTVh6ZmpLNUhGOEtkMENlTFRLYS1xaDd0TzVEV2c1OXlOaERaeGVsOTRsUHRXTkRwQ2hGNU55RzRtT01UZmYzdG5DcXB3bUN1SkMxbTNvQ0hrdTFyY2hkc1BheHkxcFBmei1xQlBTeV9fUlNHWTBFTnpYbkNvdEhnN3BVYWY0N1hLVTFfTQ?oc=5",
-      "source": "Positive News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPakszTVh6ZmpLNUhGOEtkMENlTFRLYS1xaDd0TzVEV2c1OXlOaERaeGVsOTRsUHRXTkRwQ2hGNU55RzRtT01UZmYzdG5DcXB3bUN1SkMxbTNvQ0hrdTFyY2hkc1BheHkxcFBmei1xQlBTeV9fUlNHWTBFTnpYbkNvdEhnN3BVYWY0N1hLVTFfTQ?oc=5\" target=\"_blank\">What went rig",
-      "date": "2026-12-23T07:34:14.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": null,
-      "firstSeenAt": "2026-12-26T00:10:17.048Z",
-      "isNew": false,
-      "score": 85
-    },
-    {
-      "id": "s-144a8a22",
-      "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
-      "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
-      "source": "Good News Network",
-      "summary": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s Tuition Promise has already covered tuition and fees for 8,462 Wisconsin studen",
-      "date": "2026-12-26T20:10:48.000Z",
-      "category": "Science",
-      "region": "Americas",
-      "location": {
-        "name": "Wisconsin, USA",
-        "lat": 43.78,
-        "lon": -88.79
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/University-of-Wisconsin-Madison-campus-by-Taylor-Wolfram-and-UW%E2%80%93Madison-cropped.jpeg",
-      "firstSeenAt": "2026-12-27T00:34:47.564Z",
-      "isNew": false,
-      "score": 88
     },
     {
       "id": "s-9e951197",
@@ -893,6 +885,21 @@
       "firstSeenAt": "2026-12-25T20:12:42.474Z",
       "isNew": false,
       "score": 87
+    },
+    {
+      "id": "s-309d02f6",
+      "title": "What went right in 2026: the top 24 good news stories of the year - Positive News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPakszTVh6ZmpLNUhGOEtkMENlTFRLYS1xaDd0TzVEV2c1OXlOaERaeGVsOTRsUHRXTkRwQ2hGNU55RzRtT01UZmYzdG5DcXB3bUN1SkMxbTNvQ0hrdTFyY2hkc1BheHkxcFBmei1xQlBTeV9fUlNHWTBFTnpYbkNvdEhnN3BVYWY0N1hLVTFfTQ?oc=5",
+      "source": "Positive News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPakszTVh6ZmpLNUhGOEtkMENlTFRLYS1xaDd0TzVEV2c1OXlOaERaeGVsOTRsUHRXTkRwQ2hGNU55RzRtT01UZmYzdG5DcXB3bUN1SkMxbTNvQ0hrdTFyY2hkc1BheHkxcFBmei1xQlBTeV9fUlNHWTBFTnpYbkNvdEhnN3BVYWY0N1hLVTFfTQ?oc=5\" target=\"_blank\">What went rig",
+      "date": "2026-12-23T07:34:14.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": null,
+      "firstSeenAt": "2026-12-26T00:10:17.048Z",
+      "isNew": false,
+      "score": 85
     },
     {
       "id": "s-2197b209",
@@ -933,25 +940,6 @@
       "score": 89
     },
     {
-      "id": "s-13382261",
-      "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
-      "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
-      "source": "Good Good Good",
-      "summary": "In 2022, New Yorkers shared a meal on a city street. Now 30 cities have hosted their own ‘longest table.’",
-      "date": "2026-12-21T20:32:00.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": {
-        "name": "New York, USA",
-        "lat": 40.71,
-        "lon": -74.01
-      },
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b298c440f28f3a1834f3524_6b298c439fa07731b62b65c1_the-longest-table-community-potluck-nonprofit-featured.webp",
-      "firstSeenAt": "2026-12-25T20:12:42.474Z",
-      "isNew": false,
-      "score": 80
-    },
-    {
       "id": "s-231503f1",
       "title": "How Bogotá Took Back Its Streets With Paint and Plants",
       "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
@@ -971,34 +959,38 @@
       "score": 82
     },
     {
-      "id": "s-839a3881",
-      "title": "How the world has changed for the better in your lifetime – according to you - Positive News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEJRa09MQm9RWFRnRHUtR1czZU8tb0tJbjI1RS1tUWxrSFRQblMwSkx0bHZkbDNpNHdDN2JkOGFTVFJ0aFM1b2ZTbTlSMGIxYkI2OF9GWkphaGdUNXFLd05XcVE1dWl6MnVYLU5uLVpIekw2NEdiZUx6NVc0dUwtRFUwYUc4Zm9hZnBsaUlwZzNOV25ORmw4U0psTG42czRsdzhEdk8wSXdiN1dCd0E?oc=5",
-      "source": "Positive News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEJRa09MQm9RWFRnRHUtR1czZU8tb0tJbjI1RS1tUWxrSFRQblMwSkx0bHZkbDNpNHdDN2JkOGFTVFJ0aFM1b2ZTbTlSMGIxYkI2OF9GWkphaGdUNXFLd05XcVE1dWl6MnVYLU5uLVpIekw2NEdiZUx6NVc0dUwtRFUwYUc4Zm9hZnBsaUlwZzNOV25ORmw4U0psTG42czRsdzhEdk8wSXdiN1",
-      "date": "2026-12-22T08:33:56.000Z",
+      "id": "s-13382261",
+      "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+      "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+      "source": "Good Good Good",
+      "summary": "In 2022, New Yorkers shared a meal on a city street. Now 30 cities have hosted their own ‘longest table.’",
+      "date": "2026-12-21T20:32:00.000Z",
       "category": "Community",
+      "region": "Global",
+      "location": {
+        "name": "New York, USA",
+        "lat": 40.71,
+        "lon": -74.01
+      },
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b298c440f28f3a1834f3524_6b298c439fa07731b62b65c1_the-longest-table-community-potluck-nonprofit-featured.webp",
+      "firstSeenAt": "2026-12-25T20:12:42.474Z",
+      "isNew": false,
+      "score": 77
+    },
+    {
+      "id": "s-fad0661d",
+      "title": "Wee-cycling – turning festivalgoers’ pee into fertiliser for trees - Positive News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1FMTjREM3BQUURIeVFJVlpBWWZSYlRzT1Z0MjVJZ2Npb2lpX3N6dFJxM2lRTmc3UWdYNmZPbWlZZDJRS3lwdG1Td3dHNHJITWxELUloV0NadVNmRUd1LU5zbmh3MzlSaTlpTkp0UksyenJRSFgwM1lWNXFyNW9nTVl2OGZIQzhtVVZHV3NONmNObmpjRWNz?oc=5",
+      "source": "Positive News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1FMTjREM3BQUURIeVFJVlpBWWZSYlRzT1Z0MjVJZ2Npb2lpX3N6dFJxM2lRTmc3UWdYNmZPbWlZZDJRS3lwdG1Td3dHNHJITWxELUloV0NadVNmRUd1LU5zbmh3MzlSaTlpTkp0UksyenJRSFgwM1lWNXFyNW9nTVl2OGZIQzhtVVZHV3NONmNObmpjRWNz?oc=5\" target=\"_blank\">Wee",
+      "date": "2026-12-21T09:53:49.000Z",
+      "category": "Wildlife",
       "region": "Global",
       "location": null,
       "image": null,
-      "firstSeenAt": "2026-12-28T04:38:48.754Z",
-      "isNew": false,
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
+      "isNew": true,
       "score": 85
-    },
-    {
-      "id": "s-5da291cb",
-      "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
-      "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
-      "source": "Good Good Good",
-      "summary": "Your weekly roundup of the best good news worth celebrating",
-      "date": "2026-12-19T13:00:00.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2537fcff7c82ac029a981a_Good-News-This-Week-December-19-2026.jpg",
-      "firstSeenAt": "2026-12-28T04:38:48.754Z",
-      "isNew": false,
-      "score": 80
     }
   ]
 }
