@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T23:02:30.295Z",
-  "totalStoriesCounted": 96,
+  "updated": "2026-12-30T04:50:09.462Z",
+  "totalStoriesCounted": 101,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -97,14 +97,19 @@
     "s-d3411002",
     "s-fc3c0482",
     "s-10847faa",
-    "s-f5b56157"
+    "s-f5b56157",
+    "s-0e3c0fe9",
+    "s-5639bbd0",
+    "s-6e63e756",
+    "s-a8e90992",
+    "s-d7fcfb9d"
   ],
   "countries": [
     {
       "country": "United States",
       "region": "Americas",
-      "totalScore": 3545,
-      "count": 40,
+      "totalScore": 3723,
+      "count": 42,
       "maxScore": 99,
       "minYear": 2006,
       "maxYear": 2026,
@@ -133,22 +138,22 @@
     {
       "country": "United Kingdom",
       "region": "Europe",
-      "totalScore": 357,
-      "count": 4,
+      "totalScore": 443,
+      "count": 5,
       "maxScore": 98,
       "minYear": 2024,
       "maxYear": 2026,
-      "avgScore": 89.3
+      "avgScore": 88.6
     },
     {
       "country": "Netherlands",
       "region": "Europe",
-      "totalScore": 268,
-      "count": 3,
+      "totalScore": 354,
+      "count": 4,
       "maxScore": 93,
       "minYear": 2018,
       "maxYear": 2026,
-      "avgScore": 89.3
+      "avgScore": 88.5
     },
     {
       "country": "South Korea",
@@ -279,6 +284,16 @@
       "minYear": 2013,
       "maxYear": 2013,
       "avgScore": 90
+    },
+    {
+      "country": "Africa",
+      "region": "Africa",
+      "totalScore": 86,
+      "count": 1,
+      "maxScore": 86,
+      "minYear": 2026,
+      "maxYear": 2026,
+      "avgScore": 86
     },
     {
       "country": "Mexico",

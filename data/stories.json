@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-29T23:02:30.295Z",
+  "updated": "2026-12-30T04:50:09.462Z",
   "bounty": "https://poidh.xyz/base/bounty/1627",
   "stats": {
     "fetched": 415,
     "verified": 48,
-    "rejected": 57,
-    "newCount": 9,
-    "locatedCount": 25,
-    "imageCount": 46,
+    "rejected": 56,
+    "newCount": 18,
+    "locatedCount": 27,
+    "imageCount": 47,
     "sourcesActive": [
       "Good News Network",
       "Reasons to be Cheerful",
@@ -21,20 +21,20 @@
       "ESA Space"
     ],
     "regionCounts": {
-      "Americas": 8,
-      "Europe": 3,
-      "Africa": 1,
-      "Asia-Pacific": 11,
-      "Global": 25
+      "Americas": 9,
+      "Europe": 4,
+      "Africa": 2,
+      "Asia-Pacific": 9,
+      "Global": 24
     },
     "categoryCounts": {
-      "Community": 17,
-      "Space": 3,
+      "Community": 18,
       "Science": 8,
-      "Culture": 3,
-      "Wildlife": 5,
       "Health": 8,
-      "Climate": 4
+      "Space": 3,
+      "Wildlife": 4,
+      "Culture": 5,
+      "Climate": 2
     }
   },
   "rejectedSample": [
@@ -62,6 +62,11 @@
       "title": "Egg production kills more animals than beef, pork, and lamb combined",
       "source": "Our World in Data",
       "reason": "Headline keyword: \"kills\""
+    },
+    {
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "source": "ScienceDaily",
+      "reason": "Summary keyword: \"dead\""
     },
     {
       "title": "Even a broken link can trigger a dangerous AI “meltdown”",
@@ -152,14 +157,43 @@
       "title": "A bizarre contagious cancer is spreading from fish to fish",
       "source": "ScienceDaily",
       "reason": "Outside constructive signal filter"
-    },
-    {
-      "title": "Strange distortions in cosmic light could unmask dark matter",
-      "source": "ScienceDaily",
-      "reason": "Outside constructive signal filter"
     }
   ],
   "stories": [
+    {
+      "id": "s-7c912d59",
+      "title": "Buying a Saree? Weavers Share 6 Simple Checks to Tell a Handloom From a Powerloom Copy",
+      "url": "https://thebetterindia.com/culture/how-to-identify-handloom-saree-vs-powerloom-keyphrase-how-to-identify-handloom-saree-12940279",
+      "source": "The Better India",
+      "summary": "Two sarees hang beside each other in a textile showroom. Both feature elaborate borders, intricate motifs and beautiful colours. One was painstakingly woven by an artisan, while the other was produced on a powerloom. A handloom is operated by the weaver by hand or foot, while a p",
+      "date": "2026-12-30T02:53:53.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-17-44-30.png",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
+      "id": "s-0e3c0fe9",
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-",
+      "date": "2026-12-29T23:07:29.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": {
+        "name": "Boston, USA",
+        "lat": 42.36,
+        "lon": -71.06
+      },
+      "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": true,
+      "score": 89
+    },
     {
       "id": "s-38f56d23",
       "title": "The reality of living with OCD, and why we should talk about it more",
@@ -191,6 +225,40 @@
       "score": 83
     },
     {
+      "id": "s-f5b56157",
+      "title": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
+      "url": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
+      "source": "Good News Network",
+      "summary": "The son of a Vietnam War veteran is seeking out the authors of a collection of Christmas cards that Vietnamese schoolgirls mailed to his father in 1966. Despite 60 years, an ocean, the fog of war, and a rather significant language barrier separating Dave Jacobson and the card wri",
+      "date": "2026-12-29T19:32:17.000Z",
+      "category": "Community",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Vietnam",
+        "lat": 14.06,
+        "lon": 108.28
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-GNN-by-fireswepttrail.org_-1.jpg",
+      "firstSeenAt": "2026-12-29T23:02:30.295Z",
+      "isNew": true,
+      "score": 85
+    },
+    {
+      "id": "s-ff56e01d",
+      "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+      "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:53.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.optimistdaily.com/wp-content/uploads/12-3.png",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
       "id": "s-3ff9c1c5",
       "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
       "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
@@ -204,6 +272,78 @@
       "firstSeenAt": "2026-12-29T23:02:30.295Z",
       "isNew": true,
       "score": 86
+    },
+    {
+      "id": "s-10847faa",
+      "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+      "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+      "source": "Good News Network",
+      "summary": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping ",
+      "date": "2026-12-29T19:00:55.000Z",
+      "category": "Community",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "South Korea",
+        "lat": 36.5,
+        "lon": 127.8
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
+      "firstSeenAt": "2026-12-29T23:02:30.295Z",
+      "isNew": true,
+      "score": 85
+    },
+    {
+      "id": "s-5639bbd0",
+      "title": "WasteBar turns cigarette butt waste into food currency in the Netherlands",
+      "url": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:45.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "Netherlands",
+        "lat": 52.37,
+        "lon": 4.9
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/10-11.png",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
+      "id": "s-6e63e756",
+      "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
+      "url": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:29.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "London, UK",
+        "lat": 51.51,
+        "lon": -0.13
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-11.png",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
+      "id": "s-c5557adf",
+      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "source": "ScienceDaily",
+      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
+      "date": "2026-12-29T15:02:37.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
+      "firstSeenAt": "2026-12-29T23:02:30.295Z",
+      "isNew": true,
+      "score": 89
     },
     {
       "id": "s-494e8645",
@@ -240,44 +380,6 @@
       "score": 86
     },
     {
-      "id": "s-10847faa",
-      "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-      "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-      "source": "Good News Network",
-      "summary": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping ",
-      "date": "2026-12-29T19:00:55.000Z",
-      "category": "Community",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "South Korea",
-        "lat": 36.5,
-        "lon": 127.8
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
-      "firstSeenAt": "2026-12-29T23:02:30.295Z",
-      "isNew": true,
-      "score": 85
-    },
-    {
-      "id": "s-f5b56157",
-      "title": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
-      "url": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
-      "source": "Good News Network",
-      "summary": "The son of a Vietnam War veteran is seeking out the authors of a collection of Christmas cards that Vietnamese schoolgirls mailed to his father in 1966. Despite 60 years, an ocean, the fog of war, and a rather significant language barrier separating Dave Jacobson and the card wri",
-      "date": "2026-12-29T19:32:17.000Z",
-      "category": "Community",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "Vietnam",
-        "lat": 14.06,
-        "lon": 108.28
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-GNN-by-fireswepttrail.org_-1.jpg",
-      "firstSeenAt": "2026-12-29T23:02:30.295Z",
-      "isNew": true,
-      "score": 85
-    },
-    {
       "id": "s-73c8038c",
       "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
       "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
@@ -297,21 +399,6 @@
       "score": 88
     },
     {
-      "id": "s-c5557adf",
-      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-      "source": "ScienceDaily",
-      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
-      "date": "2026-12-29T15:02:37.000Z",
-      "category": "Wildlife",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
-      "firstSeenAt": "2026-12-29T23:02:30.295Z",
-      "isNew": true,
-      "score": 89
-    },
-    {
       "id": "s-d4d5eded",
       "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
       "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
@@ -325,6 +412,21 @@
       "firstSeenAt": "2026-12-29T14:29:44.345Z",
       "isNew": false,
       "score": 91
+    },
+    {
+      "id": "s-af7a740c",
+      "title": "A Sky of Orange, Pink and Purple: Discover Mussoorie’s Rare Winterline",
+      "url": "https://thebetterindia.com/culture/winterline-phenomenon-sunsets-travel-mussoorie-india-12959625",
+      "source": "The Better India",
+      "summary": "The sun has slipped behind the mountains, but the sky isn't quite ready to let go of the day. A band of deep orange stretches across the horizon, melting into shades of yellow, rose, mauve and violet. Above it, the sky turns a dusky blue, while the mountains below slowly disappea",
+      "date": "2026-12-29T08:16:49.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/29/winterline-mussoorie-2026-12-29-13-39-58.png",
+      "firstSeenAt": "2026-12-29T14:29:44.345Z",
+      "isNew": false,
+      "score": 86
     },
     {
       "id": "s-46a6f093",
@@ -346,38 +448,38 @@
       "score": 89
     },
     {
-      "id": "s-af7a740c",
-      "title": "A Sky of Orange, Pink and Purple: Discover Mussoorie’s Rare Winterline",
-      "url": "https://thebetterindia.com/culture/winterline-phenomenon-sunsets-travel-mussoorie-india-12959625",
-      "source": "The Better India",
-      "summary": "The sun has slipped behind the mountains, but the sky isn't quite ready to let go of the day. A band of deep orange stretches across the horizon, melting into shades of yellow, rose, mauve and violet. Above it, the sky turns a dusky blue, while the mountains below slowly disappea",
-      "date": "2026-12-29T08:16:49.000Z",
+      "id": "s-db465011",
+      "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+      "source": "ScienceDaily",
+      "summary": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum i",
+      "date": "2026-12-29T06:13:07.000Z",
       "category": "Science",
       "region": "Global",
       "location": null,
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/29/winterline-mussoorie-2026-12-29-13-39-58.png",
-      "firstSeenAt": "2026-12-29T14:29:44.345Z",
-      "isNew": false,
-      "score": 86
+      "image": "https://www.sciencedaily.com/images/1920/iot-telecommunication-technology-global-connections.webp",
+      "firstSeenAt": "2026-12-29T23:02:30.295Z",
+      "isNew": true,
+      "score": 89
     },
     {
-      "id": "s-96bc855e",
-      "title": "Giant sequoia clones from 3,000-year-old trees are taking root in Detroit",
-      "url": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
+      "id": "s-a8e90992",
+      "title": "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
+      "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
       "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:19.000Z",
-      "category": "Wildlife",
-      "region": "Americas",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:11.000Z",
+      "category": "Culture",
+      "region": "Africa",
       "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
+        "name": "Africa",
+        "lat": 4,
+        "lon": 20
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/11-3.png",
-      "firstSeenAt": "2026-12-29T14:29:44.345Z",
-      "isNew": false,
-      "score": 92
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-4.png",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": true,
+      "score": 86
     },
     {
       "id": "s-16053f60",
@@ -418,21 +520,6 @@
       "score": 92
     },
     {
-      "id": "s-db465011",
-      "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
-      "source": "ScienceDaily",
-      "summary": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum i",
-      "date": "2026-12-29T06:13:07.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/iot-telecommunication-technology-global-connections.webp",
-      "firstSeenAt": "2026-12-29T23:02:30.295Z",
-      "isNew": true,
-      "score": 89
-    },
-    {
       "id": "s-258295e0",
       "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
       "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
@@ -448,20 +535,39 @@
       "score": 86
     },
     {
-      "id": "s-d3411002",
-      "title": "Wet coffee waste becomes coal-grade fuel in under two minutes",
-      "url": "https://www.optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2/",
+      "id": "s-96bc855e",
+      "title": "Giant sequoia clones from 3,000-year-old trees are taking root in Detroit",
+      "url": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
       "source": "The Optimist Daily",
       "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:06.000Z",
-      "category": "Science",
-      "region": "Asia-Pacific",
+      "date": "2026-12-29T00:00:19.000Z",
+      "category": "Wildlife",
+      "region": "Americas",
       "location": {
-        "name": "South Korea",
-        "lat": 36.5,
-        "lon": 127.8
+        "name": "California, USA",
+        "lat": 36.78,
+        "lon": -119.42
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/10-10.png",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-3.png",
+      "firstSeenAt": "2026-12-29T14:29:44.345Z",
+      "isNew": false,
+      "score": 92
+    },
+    {
+      "id": "s-fc3c0482",
+      "title": "A wireless eye implant is helping people with macular degeneration read again",
+      "url": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
+      "date": "2026-12-29T00:00:18.000Z",
+      "category": "Science",
+      "region": "Europe",
+      "location": {
+        "name": "France",
+        "lat": 46.23,
+        "lon": 2.21
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/12-2.png",
       "firstSeenAt": "2026-12-29T14:29:44.345Z",
       "isNew": false,
       "score": 89
@@ -486,20 +592,35 @@
       "score": 87
     },
     {
-      "id": "s-fc3c0482",
-      "title": "A wireless eye implant is helping people with macular degeneration read again",
-      "url": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
+      "id": "s-613049ea",
+      "title": "Researchers build a hemp plastic that rivals PET",
+      "url": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
       "source": "The Optimist Daily",
       "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:18.000Z",
+      "date": "2026-12-29T00:00:04.000Z",
+      "category": "Climate",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-10.png",
+      "firstSeenAt": "2026-12-29T14:29:44.345Z",
+      "isNew": false,
+      "score": 89
+    },
+    {
+      "id": "s-d3411002",
+      "title": "Wet coffee waste becomes coal-grade fuel in under two minutes",
+      "url": "https://www.optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
+      "date": "2026-12-29T00:00:06.000Z",
       "category": "Science",
-      "region": "Europe",
+      "region": "Asia-Pacific",
       "location": {
-        "name": "France",
-        "lat": 46.23,
-        "lon": 2.21
+        "name": "South Korea",
+        "lat": 36.5,
+        "lon": 127.8
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/12-2.png",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/10-10.png",
       "firstSeenAt": "2026-12-29T14:29:44.345Z",
       "isNew": false,
       "score": 89
@@ -524,51 +645,6 @@
       "score": 90
     },
     {
-      "id": "s-613049ea",
-      "title": "Researchers build a hemp plastic that rivals PET",
-      "url": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:04.000Z",
-      "category": "Climate",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-10.png",
-      "firstSeenAt": "2026-12-29T14:29:44.345Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-d17f8b6f",
-      "title": "Cancer-fighting bacteria: how engineered microbes could \"eat\" tumors from the inside out",
-      "url": "https://www.optimistdaily.com/2026/12/cancer-fighting-bacteria-how-engineered-microbes-could-eat-tumors-from-the-inside-out-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:01.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/8-9.png",
-      "firstSeenAt": "2026-12-29T14:29:44.345Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-c2eaf177",
-      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
-      "source": "ScienceDaily",
-      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
-      "date": "2026-12-28T17:07:57.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/senior-woman-outdoors-meditation.webp",
-      "firstSeenAt": "2026-12-29T01:27:53.563Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
       "id": "s-24b22753",
       "title": "2026 was filled with a whole lot of good news — these were your top stories of the year",
       "url": "https://www.goodgoodgood.co/articles/top-good-news-stories-2026",
@@ -582,55 +658,6 @@
       "firstSeenAt": "2026-12-29T01:27:53.563Z",
       "isNew": false,
       "score": 83
-    },
-    {
-      "id": "s-8d633bdd",
-      "title": "A common mineral may hold the key to shutting down gut inflammation",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
-      "source": "ScienceDaily",
-      "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory con",
-      "date": "2026-12-28T15:23:23.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
-      "firstSeenAt": "2026-12-29T01:27:53.563Z",
-      "isNew": false,
-      "score": 92
-    },
-    {
-      "id": "s-4dfd41c7",
-      "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
-      "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
-      "source": "Good News Network",
-      "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country's recorded history. Nearly 1 in 3 Americans gave their time to help others, whether at food banks, ",
-      "date": "2026-12-28T16:30:32.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg",
-      "firstSeenAt": "2026-12-29T01:27:53.563Z",
-      "isNew": false,
-      "score": 88
-    },
-    {
-      "id": "s-081a1350",
-      "title": "He Had No Money or Coach to Learn Chess. Now, He Is Helping 10,000 Children Play the Game",
-      "url": "https://thebetterindia.com/changemakers/chandrajeet-rajawat-udaipur-kingdom-of-chess-12943160",
-      "source": "The Better India",
-      "summary": "There was a time when Chandrajeet Singh Rajawat did not know where the next leg of his chess journey would take him, or how he would pay for it. He had a board to get to, and little else. &ldquo;I fought with my parents and I left home and I had no money, no mentor,&rdquo; he tol",
-      "date": "2026-12-28T13:30:38.000Z",
-      "category": "Community",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/feature-66-2026-12-24-16-46-38.png",
-      "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": false,
-      "score": 86
     },
     {
       "id": "s-69794fab",
@@ -652,6 +679,55 @@
       "score": 85
     },
     {
+      "id": "s-d7fcfb9d",
+      "title": "Yale will offer free tuition to families earning under $200,000 starting in 2026",
+      "url": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:14.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": {
+        "name": "Boston, USA",
+        "lat": 42.36,
+        "lon": -71.06
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/8-10.png",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": true,
+      "score": 89
+    },
+    {
+      "id": "s-c2eaf177",
+      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "source": "ScienceDaily",
+      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+      "date": "2026-12-28T17:07:57.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/senior-woman-outdoors-meditation.webp",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-4dfd41c7",
+      "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+      "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+      "source": "Good News Network",
+      "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country's recorded history. Nearly 1 in 3 Americans gave their time to help others, whether at food banks, ",
+      "date": "2026-12-28T16:30:32.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
       "id": "s-ce054c20",
       "title": "Webb Telescope Brings Hidden Stars to Light",
       "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
@@ -671,23 +747,23 @@
       "score": 90
     },
     {
-      "id": "s-590150f6",
-      "title": "Before You Plan Your Best Year Yet, How Is Your Mental Health Doing?",
-      "url": "https://thebetterindia.com/health-care/mental-health-checklist-new-year-2027-psychologist-tips-12944121",
+      "id": "s-081a1350",
+      "title": "He Had No Money or Coach to Learn Chess. Now, He Is Helping 10,000 Children Play the Game",
+      "url": "https://thebetterindia.com/changemakers/chandrajeet-rajawat-udaipur-kingdom-of-chess-12943160",
       "source": "The Better India",
-      "summary": "The countdown to 2027 comes with a familiar ritual. We make lists of everything we want to change: the weight we want to lose, the money we want to save, the job we want to land, the relationships we want to fix and the habits we promise to leave behind. But somewhere between cre",
-      "date": "2026-12-28T11:30:37.000Z",
-      "category": "Health",
+      "summary": "There was a time when Chandrajeet Singh Rajawat did not know where the next leg of his chess journey would take him, or how he would pay for it. He had a board to get to, and little else. &ldquo;I fought with my parents and I left home and I had no money, no mentor,&rdquo; he tol",
+      "date": "2026-12-28T13:30:38.000Z",
+      "category": "Community",
       "region": "Asia-Pacific",
       "location": {
         "name": "India",
         "lat": 20.59,
         "lon": 78.96
       },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/1-2026-12-24-15-31-47.png",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/feature-66-2026-12-24-16-46-38.png",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
       "isNew": false,
-      "score": 89
+      "score": 86
     },
     {
       "id": "s-a5c67eb8",
@@ -705,46 +781,20 @@
       "score": 91
     },
     {
-      "id": "s-d26cb113",
-      "title": "A common eye health supplement could supercharge cancer treatments",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
-      "source": "ScienceDaily",
-      "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
-      "date": "2026-12-28T10:42:26.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
-      "firstSeenAt": "2026-12-29T01:27:53.563Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-7aff4c39",
-      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
-      "date": "2026-12-28T01:38:02.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/abstract-atomic-material-quantum-magnetism.webp",
-      "firstSeenAt": "2026-12-29T01:27:53.563Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-8c250d84",
-      "title": "Is This Snowfall Good News for Kashmir’s Farmers?",
-      "url": "https://thebetterindia.com/farming/kashmir-snowfall-farmers-crops-12956351",
+      "id": "s-590150f6",
+      "title": "Before You Plan Your Best Year Yet, How Is Your Mental Health Doing?",
+      "url": "https://thebetterindia.com/health-care/mental-health-checklist-new-year-2027-psychologist-tips-12944121",
       "source": "The Better India",
-      "summary": "For a farmer in Kashmir, the first snowfall of winter carries the promise of better growing conditions in the months ahead. It brings the hope that the streams will flow well into summer, the orchards will have enough moisture, and the fields will be ready for another growing sea",
-      "date": "2026-12-28T08:31:01.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/28/kashmir-snowfall-for-crops-2026-12-28-16-29-22.png",
+      "summary": "The countdown to 2027 comes with a familiar ritual. We make lists of everything we want to change: the weight we want to lose, the money we want to save, the job we want to land, the relationships we want to fix and the habits we promise to leave behind. But somewhere between cre",
+      "date": "2026-12-28T11:30:37.000Z",
+      "category": "Health",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/1-2026-12-24-15-31-47.png",
       "firstSeenAt": "2026-12-28T15:30:27.361Z",
       "isNew": false,
       "score": 89
@@ -769,78 +819,66 @@
       "score": 85
     },
     {
-      "id": "s-b6a67c68",
-      "title": "How Niger restored 5 million hectares without planting a single tree",
-      "url": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rare",
-      "date": "2026-12-28T00:00:25.000Z",
-      "category": "Wildlife",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "Australia",
-        "lat": -25.27,
-        "lon": 133.77
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/10-9.png",
-      "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-642c7b23",
-      "title": "The Great Bubble Barrier: bubble curtains are intercepting 86 percent of river plastic",
-      "url": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rare",
-      "date": "2026-12-28T00:00:29.000Z",
-      "category": "Climate",
-      "region": "Europe",
-      "location": {
-        "name": "Netherlands",
-        "lat": 52.37,
-        "lon": 4.9
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/8-8.png",
-      "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-c97837e2",
-      "title": "Mexico's desert ecosystem is healing months after bison reintroduction",
-      "url": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rare",
-      "date": "2026-12-28T00:00:17.000Z",
-      "category": "Community",
+      "id": "s-4331b125",
+      "title": "99-Year-Old WWII Navy Veteran Becomes UCF's Oldest Graduate",
+      "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+      "source": "Good News Network",
+      "summary": "With a new year on the way, many need a reminder that it's never too late to chase a dream. Ed Cerni, 99, just a fulfilled a goal decades in the making, becoming the oldest graduate in the University of Central Florida's history. His route to a diploma was anything but convention",
+      "date": "2026-12-28T13:21:11.000Z",
+      "category": "Science",
       "region": "Americas",
       "location": {
-        "name": "Mexico",
-        "lat": 23.63,
-        "lon": -102.55
+        "name": "Florida, USA",
+        "lat": 28.57,
+        "lon": -80.65
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-9.png",
-      "firstSeenAt": "2026-12-28T15:30:27.361Z",
-      "isNew": false,
-      "score": 86
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-25.jpg",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": true,
+      "score": 85
     },
     {
-      "id": "s-0a71200f",
-      "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
-      "url": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rare",
-      "date": "2026-12-28T00:00:24.000Z",
-      "category": "Climate",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/11-2.png",
-      "firstSeenAt": "2026-12-28T15:30:27.361Z",
+      "id": "s-cc4d479f",
+      "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
+      "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
+      "source": "Good Good Good",
+      "summary": "Your weekly roundup of the best good news worth celebrating",
+      "date": "2026-12-26T13:00:00.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2f875b2a89dbe9f3bf0e80_Good-News-This-Week-December-26-2026.jpg",
+      "firstSeenAt": "2026-12-26T13:11:07.340Z",
+      "isNew": false,
+      "score": 80
+    },
+    {
+      "id": "s-8d633bdd",
+      "title": "A common mineral may hold the key to shutting down gut inflammation",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+      "source": "ScienceDaily",
+      "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory con",
+      "date": "2026-12-28T15:23:23.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
+      "isNew": false,
+      "score": 92
+    },
+    {
+      "id": "s-d26cb113",
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "source": "ScienceDaily",
+      "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
+      "date": "2026-12-28T10:42:26.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
       "isNew": false,
       "score": 86
     },
@@ -858,25 +896,6 @@
       "firstSeenAt": "2026-12-25T14:37:00.517Z",
       "isNew": false,
       "score": 87
-    },
-    {
-      "id": "s-ad4b2a0c",
-      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-      "source": "ScienceDaily",
-      "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
-      "date": "2026-12-27T16:03:59.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": {
-        "name": "United States",
-        "lat": 39.83,
-        "lon": -98.58
-      },
-      "image": "https://www.sciencedaily.com/images/1920/high-blood-pressure-monitor.webp",
-      "firstSeenAt": "2026-12-27T21:52:36.066Z",
-      "isNew": false,
-      "score": 86
     },
     {
       "id": "s-6fce98a4",
@@ -898,36 +917,6 @@
       "score": 87
     },
     {
-      "id": "s-cc4d479f",
-      "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
-      "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
-      "source": "Good Good Good",
-      "summary": "Your weekly roundup of the best good news worth celebrating",
-      "date": "2026-12-26T13:00:00.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2f875b2a89dbe9f3bf0e80_Good-News-This-Week-December-26-2026.jpg",
-      "firstSeenAt": "2026-12-26T13:11:07.340Z",
-      "isNew": false,
-      "score": 80
-    },
-    {
-      "id": "s-309d02f6",
-      "title": "What went right in 2026: the top 24 good news stories of the year - Positive News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPakszTVh6ZmpLNUhGOEtkMENlTFRLYS1xaDd0TzVEV2c1OXlOaERaeGVsOTRsUHRXTkRwQ2hGNU55RzRtT01UZmYzdG5DcXB3bUN1SkMxbTNvQ0hrdTFyY2hkc1BheHkxcFBmei1xQlBTeV9fUlNHWTBFTnpYbkNvdEhnN3BVYWY0N1hLVTFfTQ?oc=5",
-      "source": "Positive News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPakszTVh6ZmpLNUhGOEtkMENlTFRLYS1xaDd0TzVEV2c1OXlOaERaeGVsOTRsUHRXTkRwQ2hGNU55RzRtT01UZmYzdG5DcXB3bUN1SkMxbTNvQ0hrdTFyY2hkc1BheHkxcFBmei1xQlBTeV9fUlNHWTBFTnpYbkNvdEhnN3BVYWY0N1hLVTFfTQ?oc=5\" target=\"_blank\">What went rig",
-      "date": "2026-12-23T07:34:14.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": null,
-      "firstSeenAt": "2026-12-29T23:02:30.295Z",
-      "isNew": true,
-      "score": 85
-    },
-    {
       "id": "s-9e951197",
       "title": "A Seattle artist is removing deadnames from Christmas stockings for free: ‘Something I could do for trans folks’",
       "url": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
@@ -947,6 +936,44 @@
       "score": 84
     },
     {
+      "id": "s-2197b209",
+      "title": "‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children",
+      "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-portland-record-breaking-2026",
+      "source": "Good Good Good",
+      "summary": "On December 18, Tatas for Toys hosted their 16th annual fundraiser at the Aladdin Theater in Portland, Oregon.",
+      "date": "2026-12-22T19:46:00.000Z",
+      "category": "Culture",
+      "region": "Americas",
+      "location": {
+        "name": "Oregon, USA",
+        "lat": 43.8,
+        "lon": -120.55
+      },
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2ad33470ace2533e2876e2_6b2ad333a52532a90f6177fb_tatas-for-toys-portland-record-breaking-2026-featured-2.webp",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": true,
+      "score": 80
+    },
+    {
+      "id": "s-13382261",
+      "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+      "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+      "source": "Good Good Good",
+      "summary": "In 2022, New Yorkers shared a meal on a city street. Now 30 cities have hosted their own ‘longest table.’",
+      "date": "2026-12-21T20:32:00.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": {
+        "name": "New York, USA",
+        "lat": 40.71,
+        "lon": -74.01
+      },
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b298c440f28f3a1834f3524_6b298c439fa07731b62b65c1_the-longest-table-community-potluck-nonprofit-featured.webp",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": true,
+      "score": 77
+    },
+    {
       "id": "s-5c5cad1c",
       "title": "How forgiveness and friendship can overcome hatred - Positive News",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPend5dmlKMGdCS0x1WG1nLWl0a2VCSVJwcG9XR3B3U191WWtSb29CSnFqdko1MHM5b0V6LWhDNDNvNmJ3UDk2NGl5aWdlZ2tvUjJpdjJCRkQzeDFGN1AyTHJrVlpqb1k1V0hTOHNPYmJNNThBenNQMFZYMWVHaDZUY2t4S1RPbkh3dXNMbW5R?oc=5",
@@ -960,25 +987,6 @@
       "firstSeenAt": "2026-12-27T21:52:36.066Z",
       "isNew": false,
       "score": 85
-    },
-    {
-      "id": "s-231503f1",
-      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-      "source": "Reasons to be Cheerful",
-      "summary": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious experience. Not anymore, thou",
-      "date": "2026-12-21T08:00:20.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": {
-        "name": "Colombia",
-        "lat": 4.57,
-        "lon": -74.3
-      },
-      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_20220808_115832071-scaled.jpg",
-      "firstSeenAt": "2026-12-25T20:12:42.474Z",
-      "isNew": false,
-      "score": 82
     }
   ]
 }
