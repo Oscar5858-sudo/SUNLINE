@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T13:51:30.902Z",
-  "totalStoriesCounted": 119,
+  "updated": "2026-12-31T23:07:44.328Z",
+  "totalStoriesCounted": 123,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -120,14 +120,18 @@
     "s-08259fff",
     "s-3eaf01de",
     "s-022db527",
-    "s-c3e0025c"
+    "s-c3e0025c",
+    "s-868d8377",
+    "s-03b2f478",
+    "s-66643310",
+    "s-ceb046ab"
   ],
   "countries": [
     {
       "country": "United States",
       "region": "Americas",
-      "totalScore": 4157,
-      "count": 47,
+      "totalScore": 4330,
+      "count": 49,
       "maxScore": 99,
       "minYear": 2006,
       "maxYear": 2026,
@@ -176,12 +180,12 @@
     {
       "country": "Australia",
       "region": "Asia-Pacific",
-      "totalScore": 261,
-      "count": 3,
+      "totalScore": 350,
+      "count": 4,
       "maxScore": 89,
       "minYear": 2026,
       "maxYear": 2026,
-      "avgScore": 87
+      "avgScore": 87.5
     },
     {
       "country": "South Korea",
@@ -202,6 +206,16 @@
       "minYear": 2015,
       "maxYear": 2026,
       "avgScore": 93
+    },
+    {
+      "country": "South Africa",
+      "region": "Africa",
+      "totalScore": 182,
+      "count": 2,
+      "maxScore": 97,
+      "minYear": 2026,
+      "maxYear": 2026,
+      "avgScore": 91
     },
     {
       "country": "French Guiana",
@@ -356,16 +370,6 @@
     {
       "country": "Colombia",
       "region": "Global",
-      "totalScore": 85,
-      "count": 1,
-      "maxScore": 85,
-      "minYear": 2026,
-      "maxYear": 2026,
-      "avgScore": 85
-    },
-    {
-      "country": "South Africa",
-      "region": "Africa",
       "totalScore": 85,
       "count": 1,
       "maxScore": 85,
