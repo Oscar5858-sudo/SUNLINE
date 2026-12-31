@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30T23:14:56.556Z",
+  "updated": "2026-12-31T04:55:13.311Z",
   "bounty": "https://poidh.xyz/base/bounty/1627",
   "stats": {
     "fetched": 415,
     "verified": 48,
-    "rejected": 55,
-    "newCount": 14,
-    "locatedCount": 22,
-    "imageCount": 47,
+    "rejected": 54,
+    "newCount": 15,
+    "locatedCount": 24,
+    "imageCount": 48,
     "sourcesActive": [
       "Good News Network",
       "Reasons to be Cheerful",
@@ -24,16 +24,16 @@
       "Americas": 7,
       "Europe": 4,
       "Africa": 2,
-      "Asia-Pacific": 6,
-      "Global": 29
+      "Asia-Pacific": 7,
+      "Global": 28
     },
     "categoryCounts": {
       "Space": 5,
+      "Community": 19,
       "Health": 5,
-      "Wildlife": 6,
       "Tech": 1,
-      "Community": 18,
-      "Science": 7,
+      "Wildlife": 6,
+      "Science": 6,
       "Culture": 4,
       "Climate": 2
     }
@@ -115,11 +115,6 @@
       "reason": "Headline keyword: \"death\""
     },
     {
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "source": "NASA",
-      "reason": "Unreachable link"
-    },
-    {
       "title": "Good News in History, December 28",
       "source": "Good News Network",
       "reason": "Recurring history roundup"
@@ -158,6 +153,11 @@
       "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
       "source": "ScienceDaily",
       "reason": "Outside constructive signal filter"
+    },
+    {
+      "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+      "source": "ScienceDaily",
+      "reason": "Outside constructive signal filter"
     }
   ],
   "stories": [
@@ -181,6 +181,44 @@
       "score": 87
     },
     {
+      "id": "s-337a263a",
+      "title": "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
+      "url": "https://thebetterindia.com/culture/kutch-soof-embroidery-laxmi-puwar-women-artisan-business-12965025",
+      "source": "The Better India",
+      "summary": "When the devastating 2001 Bhuj earthquake destroyed her village school, Laxmi Puwar&rsquo;s education came to an abrupt end after Class 7. However, the traditional Soof embroidery she had learnt from her mother and grandmothers eventually brought her back to the classroom &mdash;",
+      "date": "2026-12-31T02:30:37.000Z",
+      "category": "Community",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/30/soof-embroidery-in-kutch-2026-12-30-18-36-35.jpg",
+      "firstSeenAt": "2026-12-31T04:55:13.311Z",
+      "isNew": true,
+      "score": 92
+    },
+    {
+      "id": "s-e8f33087",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "source": "NASA",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Mart",
+      "date": "2026-12-30T19:07:59.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
+      "firstSeenAt": "2026-12-31T04:55:13.311Z",
+      "isNew": true,
+      "score": 87
+    },
+    {
       "id": "s-aa265785",
       "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
       "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
@@ -194,6 +232,40 @@
       "firstSeenAt": "2026-12-30T23:14:56.556Z",
       "isNew": true,
       "score": 87
+    },
+    {
+      "id": "s-0ea9414d",
+      "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
+      "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+      "source": "Good News Network",
+      "summary": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this year. This included a world-first marriage back in March of two forms of infrastru",
+      "date": "2026-12-30T20:00:07.000Z",
+      "category": "Tech",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-%C2%A9-SNAPePhoto-released-via-sbp.jpg",
+      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "isNew": true,
+      "score": 88
+    },
+    {
+      "id": "s-8292a407",
+      "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+      "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+      "source": "Good News Network",
+      "summary": "Mark Allison has been running a half marathon every day since Jan. 1, raising about $10,300 for a hospice in memory of his family. He plans to complete his 365th straight run on New Year's Eve. Allison, an endurance runner from Bedlington in Northumberland, England, is known as '",
+      "date": "2026-12-30T16:46:42.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54,
+        "lon": -2
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
+      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "isNew": true,
+      "score": 88
     },
     {
       "id": "s-744073f4",
@@ -211,16 +283,73 @@
       "score": 86
     },
     {
-      "id": "s-0ea9414d",
-      "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
-      "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+      "id": "s-74da19d9",
+      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
       "source": "Good News Network",
-      "summary": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this year. This included a world-first marriage back in March of two forms of infrastru",
-      "date": "2026-12-30T20:00:07.000Z",
-      "category": "Tech",
+      "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country's northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country's ReWild Arabia program which seeks to restore he",
+      "date": "2026-12-30T16:30:14.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": {
+        "name": "Saudi Arabia",
+        "lat": 23.89,
+        "lon": 45.08
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
+      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "isNew": true,
+      "score": 94
+    },
+    {
+      "id": "s-7331437d",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "source": "ScienceDaily",
+      "summary": ", drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+      "date": "2026-12-30T15:49:22.000Z",
+      "category": "Space",
       "region": "Global",
       "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-%C2%A9-SNAPePhoto-released-via-sbp.jpg",
+      "image": "https://www.sciencedaily.com/images/1920/mars-surface-hypolith-inset.webp",
+      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
+      "id": "s-03e0fc87",
+      "title": "How to Grow Anjeer at Home in Pots & Gardens",
+      "url": "https://thebetterindia.com/gardening/how-to-grow-figs-at-home-ajneer-backyard-terrace-12964312",
+      "source": "The Better India",
+      "summary": "Cut open a ripe fig, and you will find something unlike most other fruits . Its soft, reddish flesh is dotted with tiny crunchy seeds, while the thin skin gives way to a naturally sweet, almost honey-like taste. Known as anjeer in India, figs are commonly found in dried form in g",
+      "date": "2026-12-30T13:27:26.000Z",
+      "category": "Community",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/30/grow-figs-at-home-2026-12-30-18-37-25.png",
+      "firstSeenAt": "2026-12-30T13:38:04.870Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-74ff81f0",
+      "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "source": "Good News Network",
+      "summary": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began. The Amazon Basin lost just 1,288 square miles of forests between July of 2025 and 2026. That represents a 42% reduction from the previ",
+      "date": "2026-12-30T14:00:39.000Z",
+      "category": "Community",
+      "region": "Americas",
+      "location": {
+        "name": "Brazil",
+        "lat": -10.33,
+        "lon": -53.2
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
       "firstSeenAt": "2026-12-30T23:14:56.556Z",
       "isNew": true,
       "score": 88
@@ -245,78 +374,6 @@
       "score": 89
     },
     {
-      "id": "s-8292a407",
-      "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
-      "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
-      "source": "Good News Network",
-      "summary": "Mark Allison has been running a half marathon every day since Jan. 1, raising about $10,300 for a hospice in memory of his family. He plans to complete his 365th straight run on New Year's Eve. Allison, an endurance runner from Bedlington in Northumberland, England, is known as '",
-      "date": "2026-12-30T16:46:42.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54,
-        "lon": -2
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": true,
-      "score": 88
-    },
-    {
-      "id": "s-03e0fc87",
-      "title": "How to Grow Anjeer at Home in Pots & Gardens",
-      "url": "https://thebetterindia.com/gardening/how-to-grow-figs-at-home-ajneer-backyard-terrace-12964312",
-      "source": "The Better India",
-      "summary": "Cut open a ripe fig, and you will find something unlike most other fruits . Its soft, reddish flesh is dotted with tiny crunchy seeds, while the thin skin gives way to a naturally sweet, almost honey-like taste. Known as anjeer in India, figs are commonly found in dried form in g",
-      "date": "2026-12-30T13:27:26.000Z",
-      "category": "Community",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/30/grow-figs-at-home-2026-12-30-18-37-25.png",
-      "firstSeenAt": "2026-12-30T13:38:04.870Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-74da19d9",
-      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
-      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
-      "source": "Good News Network",
-      "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country's northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country's ReWild Arabia program which seeks to restore he",
-      "date": "2026-12-30T16:30:14.000Z",
-      "category": "Wildlife",
-      "region": "Global",
-      "location": {
-        "name": "Saudi Arabia",
-        "lat": 23.89,
-        "lon": 45.08
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": true,
-      "score": 94
-    },
-    {
-      "id": "s-9fdfa66d",
-      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-      "source": "ScienceDaily",
-      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like",
-      "date": "2026-12-30T13:40:21.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": true,
-      "score": 86
-    },
-    {
       "id": "s-30c7bd56",
       "title": "Forest-Fresh Greens, Wild Mushroom Curries & Millet Rotis: A Food Lover’s Guide to Jharkhand",
       "url": "https://thebetterindia.com/food/jharkhand-indigenous-foods-koinaar-mandua-rugra-12964850",
@@ -332,35 +389,16 @@
       "score": 89
     },
     {
-      "id": "s-74ff81f0",
-      "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
-      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
-      "source": "Good News Network",
-      "summary": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began. The Amazon Basin lost just 1,288 square miles of forests between July of 2025 and 2026. That represents a 42% reduction from the previ",
-      "date": "2026-12-30T14:00:39.000Z",
-      "category": "Community",
-      "region": "Americas",
-      "location": {
-        "name": "Brazil",
-        "lat": -10.33,
-        "lon": -53.2
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": true,
-      "score": 88
-    },
-    {
-      "id": "s-7331437d",
-      "title": "Life on Mars could be hiding just millimeters beneath the surface",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "id": "s-9fdfa66d",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
       "source": "ScienceDaily",
-      "summary": ", drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
-      "date": "2026-12-30T15:49:22.000Z",
-      "category": "Space",
+      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like",
+      "date": "2026-12-30T13:40:21.000Z",
+      "category": "Health",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/mars-surface-hypolith-inset.webp",
+      "image": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
       "firstSeenAt": "2026-12-30T23:14:56.556Z",
       "isNew": true,
       "score": 86
@@ -381,6 +419,36 @@
       "score": 86
     },
     {
+      "id": "s-d7d7e24e",
+      "title": "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
+      "url": "https://thebetterindia.com/gardening/grow-winter-vegetables-at-home-container-gardening-tips-abhinav-yadav-instagram-12960579",
+      "source": "The Better India",
+      "summary": "You do not need a large garden or a backyard to grow your own vegetables . Even a few containers on a balcony or windowsill can give you a consistent supply of fresh greens. The trick is to start with the right vegetables, prepare a suitable soil mix, and give your plants a littl",
+      "date": "2026-12-30T07:00:38.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/29/grow-vegetables-at-home-2026-12-29-17-53-38.jpeg",
+      "firstSeenAt": "2026-12-30T13:38:04.870Z",
+      "isNew": false,
+      "score": 89
+    },
+    {
+      "id": "s-8aadc18b",
+      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "source": "ScienceDaily",
+      "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatme",
+      "date": "2026-12-30T12:56:44.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/alzheimers-disease-fda-blood-test.webp",
+      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
       "id": "s-ff56e01d",
       "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
       "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
@@ -394,21 +462,6 @@
       "firstSeenAt": "2026-12-30T04:50:09.462Z",
       "isNew": false,
       "score": 86
-    },
-    {
-      "id": "s-1d1ccbd4",
-      "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
-      "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
-      "source": "Good News Network",
-      "summary": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that's collected more than 5 tons of groceries for people in need. Known as the Magic Potty, the attraction is celebrating its 10th season in December 2026, having grown from a",
-      "date": "2026-12-30T12:30:15.000Z",
-      "category": "Space",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
-      "firstSeenAt": "2026-12-30T13:38:04.870Z",
-      "isNew": false,
-      "score": 88
     },
     {
       "id": "s-28502b1d",
@@ -426,19 +479,19 @@
       "score": 76
     },
     {
-      "id": "s-d7d7e24e",
-      "title": "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
-      "url": "https://thebetterindia.com/gardening/grow-winter-vegetables-at-home-container-gardening-tips-abhinav-yadav-instagram-12960579",
+      "id": "s-7c912d59",
+      "title": "Buying a Saree? Weavers Share 6 Simple Checks to Tell a Handloom From a Powerloom Copy",
+      "url": "https://thebetterindia.com/culture/how-to-identify-handloom-saree-vs-powerloom-keyphrase-how-to-identify-handloom-saree-12940279",
       "source": "The Better India",
-      "summary": "You do not need a large garden or a backyard to grow your own vegetables . Even a few containers on a balcony or windowsill can give you a consistent supply of fresh greens. The trick is to start with the right vegetables, prepare a suitable soil mix, and give your plants a littl",
-      "date": "2026-12-30T07:00:38.000Z",
+      "summary": "Two sarees hang beside each other in a textile showroom. Both feature elaborate borders, intricate motifs and beautiful colours. One was painstakingly woven by an artisan, while the other was produced on a powerloom. A handloom is operated by the weaver by hand or foot, while a p",
+      "date": "2026-12-30T02:53:53.000Z",
       "category": "Community",
       "region": "Global",
       "location": null,
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/29/grow-vegetables-at-home-2026-12-29-17-53-38.jpeg",
-      "firstSeenAt": "2026-12-30T13:38:04.870Z",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-17-44-30.png",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
       "isNew": false,
-      "score": 89
+      "score": 86
     },
     {
       "id": "s-5639bbd0",
@@ -460,31 +513,20 @@
       "score": 86
     },
     {
-      "id": "s-8aadc18b",
-      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
-      "source": "ScienceDaily",
-      "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatme",
-      "date": "2026-12-30T12:56:44.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/alzheimers-disease-fda-blood-test.webp",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": true,
-      "score": 86
-    },
-    {
-      "id": "s-7c912d59",
-      "title": "Buying a Saree? Weavers Share 6 Simple Checks to Tell a Handloom From a Powerloom Copy",
-      "url": "https://thebetterindia.com/culture/how-to-identify-handloom-saree-vs-powerloom-keyphrase-how-to-identify-handloom-saree-12940279",
-      "source": "The Better India",
-      "summary": "Two sarees hang beside each other in a textile showroom. Both feature elaborate borders, intricate motifs and beautiful colours. One was painstakingly woven by an artisan, while the other was produced on a powerloom. A handloom is operated by the weaver by hand or foot, while a p",
-      "date": "2026-12-30T02:53:53.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/1-2026-12-23-17-44-30.png",
+      "id": "s-a8e90992",
+      "title": "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
+      "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:11.000Z",
+      "category": "Culture",
+      "region": "Africa",
+      "location": {
+        "name": "Africa",
+        "lat": 4,
+        "lon": 20
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-4.png",
       "firstSeenAt": "2026-12-30T04:50:09.462Z",
       "isNew": false,
       "score": 86
@@ -509,23 +551,19 @@
       "score": 89
     },
     {
-      "id": "s-6e63e756",
-      "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
-      "url": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:29.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "London, UK",
-        "lat": 51.51,
-        "lon": -0.13
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-11.png",
-      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "id": "s-1d1ccbd4",
+      "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+      "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+      "source": "Good News Network",
+      "summary": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that's collected more than 5 tons of groceries for people in need. Known as the Magic Potty, the attraction is celebrating its 10th season in December 2026, having grown from a",
+      "date": "2026-12-30T12:30:15.000Z",
+      "category": "Space",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
+      "firstSeenAt": "2026-12-30T13:38:04.870Z",
       "isNew": false,
-      "score": 86
+      "score": 88
     },
     {
       "id": "s-38f56d23",
@@ -543,44 +581,6 @@
       "score": 87
     },
     {
-      "id": "s-a8e90992",
-      "title": "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
-      "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:11.000Z",
-      "category": "Culture",
-      "region": "Africa",
-      "location": {
-        "name": "Africa",
-        "lat": 4,
-        "lon": 20
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/11-4.png",
-      "firstSeenAt": "2026-12-30T04:50:09.462Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-0e3c0fe9",
-      "title": "The “impossible” LED breakthrough that could change everything",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-",
-      "date": "2026-12-29T23:07:29.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": {
-        "name": "Boston, USA",
-        "lat": 42.36,
-        "lon": -71.06
-      },
-      "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
-      "firstSeenAt": "2026-12-30T04:50:09.462Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
       "id": "s-f82c85ef",
       "title": "Over 120K people have spread joy through the world’s largest happiness project",
       "url": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
@@ -594,25 +594,6 @@
       "firstSeenAt": "2026-12-29T23:02:30.295Z",
       "isNew": false,
       "score": 83
-    },
-    {
-      "id": "s-10847faa",
-      "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-      "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-      "source": "Good News Network",
-      "summary": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping ",
-      "date": "2026-12-29T19:00:55.000Z",
-      "category": "Community",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "South Korea",
-        "lat": 36.5,
-        "lon": 127.8
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
-      "firstSeenAt": "2026-12-29T23:02:30.295Z",
-      "isNew": false,
-      "score": 85
     },
     {
       "id": "s-f5b56157",
@@ -634,21 +615,6 @@
       "score": 85
     },
     {
-      "id": "s-c5557adf",
-      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-      "source": "ScienceDaily",
-      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
-      "date": "2026-12-29T15:02:37.000Z",
-      "category": "Wildlife",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
-      "firstSeenAt": "2026-12-29T23:02:30.295Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
       "id": "s-3ff9c1c5",
       "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
       "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
@@ -664,19 +630,57 @@
       "score": 86
     },
     {
-      "id": "s-b0500880",
-      "title": "For 5000+ Children in Jharkhand, Bihar & Odisha, Going to the Anganwadi Is Now the Best Part of Their Day",
-      "url": "https://thebetterindia.com/changemakers/anganwadi-education-rural-india-nayi-disha-12939955",
-      "source": "The Better India",
-      "summary": "A little swing, a slide and colourful learning materials now greet children at the Anganwadi in Bhaluwani village, Jharkhand. Their mornings begin with prayer, followed by rhymes, puzzles and games that make learning enjoyable. For Indradev Kumar and Rasili Devi, whose two older ",
-      "date": "2026-12-29T11:30:38.000Z",
+      "id": "s-10847faa",
+      "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+      "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+      "source": "Good News Network",
+      "summary": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping ",
+      "date": "2026-12-29T19:00:55.000Z",
       "category": "Community",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "South Korea",
+        "lat": 36.5,
+        "lon": 127.8
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
+      "firstSeenAt": "2026-12-29T23:02:30.295Z",
+      "isNew": false,
+      "score": 85
+    },
+    {
+      "id": "s-0e3c0fe9",
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-",
+      "date": "2026-12-29T23:07:29.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": {
+        "name": "Boston, USA",
+        "lat": 42.36,
+        "lon": -71.06
+      },
+      "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": false,
+      "score": 89
+    },
+    {
+      "id": "s-c5557adf",
+      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "source": "ScienceDaily",
+      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
+      "date": "2026-12-29T15:02:37.000Z",
+      "category": "Wildlife",
       "region": "Global",
       "location": null,
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/larsen-and-toubro-2026-12-23-16-11-41.png",
-      "firstSeenAt": "2026-12-29T14:29:44.345Z",
+      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
+      "firstSeenAt": "2026-12-29T23:02:30.295Z",
       "isNew": false,
-      "score": 86
+      "score": 89
     },
     {
       "id": "s-73c8038c",
@@ -696,21 +700,6 @@
       "firstSeenAt": "2026-12-29T14:29:44.345Z",
       "isNew": false,
       "score": 88
-    },
-    {
-      "id": "s-258295e0",
-      "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
-      "date": "2026-12-29T09:46:34.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/breast-cancer-study-baseline-to-progression.webp",
-      "firstSeenAt": "2026-12-29T23:02:30.295Z",
-      "isNew": false,
-      "score": 86
     },
     {
       "id": "s-494e8645",
@@ -747,23 +736,53 @@
       "score": 91
     },
     {
-      "id": "s-96bc855e",
-      "title": "Giant sequoia clones from 3,000-year-old trees are taking root in Detroit",
-      "url": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:19.000Z",
-      "category": "Wildlife",
-      "region": "Americas",
-      "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/11-3.png",
+      "id": "s-b0500880",
+      "title": "For 5000+ Children in Jharkhand, Bihar & Odisha, Going to the Anganwadi Is Now the Best Part of Their Day",
+      "url": "https://thebetterindia.com/changemakers/anganwadi-education-rural-india-nayi-disha-12939955",
+      "source": "The Better India",
+      "summary": "A little swing, a slide and colourful learning materials now greet children at the Anganwadi in Bhaluwani village, Jharkhand. Their mornings begin with prayer, followed by rhymes, puzzles and games that make learning enjoyable. For Indradev Kumar and Rasili Devi, whose two older ",
+      "date": "2026-12-29T11:30:38.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/larsen-and-toubro-2026-12-23-16-11-41.png",
       "firstSeenAt": "2026-12-29T14:29:44.345Z",
       "isNew": false,
-      "score": 92
+      "score": 86
+    },
+    {
+      "id": "s-6e63e756",
+      "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
+      "url": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:29.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "London, UK",
+        "lat": 51.51,
+        "lon": -0.13
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-11.png",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-258295e0",
+      "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
+      "date": "2026-12-29T09:46:34.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/breast-cancer-study-baseline-to-progression.webp",
+      "firstSeenAt": "2026-12-29T23:02:30.295Z",
+      "isNew": false,
+      "score": 86
     },
     {
       "id": "s-fc3c0482",
@@ -782,19 +801,38 @@
       "image": "https://www.optimistdaily.com/wp-content/uploads/12-2.png",
       "firstSeenAt": "2026-12-29T14:29:44.345Z",
       "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-96bc855e",
+      "title": "Giant sequoia clones from 3,000-year-old trees are taking root in Detroit",
+      "url": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
+      "date": "2026-12-29T00:00:19.000Z",
+      "category": "Wildlife",
+      "region": "Americas",
+      "location": {
+        "name": "California, USA",
+        "lat": 36.78,
+        "lon": -119.42
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-3.png",
+      "firstSeenAt": "2026-12-29T14:29:44.345Z",
+      "isNew": false,
       "score": 89
     },
     {
-      "id": "s-af7a740c",
-      "title": "A Sky of Orange, Pink and Purple: Discover Mussoorie’s Rare Winterline",
-      "url": "https://thebetterindia.com/culture/winterline-phenomenon-sunsets-travel-mussoorie-india-12959625",
-      "source": "The Better India",
-      "summary": "The sun has slipped behind the mountains, but the sky isn't quite ready to let go of the day. A band of deep orange stretches across the horizon, melting into shades of yellow, rose, mauve and violet. Above it, the sky turns a dusky blue, while the mountains below slowly disappea",
-      "date": "2026-12-29T08:16:49.000Z",
-      "category": "Science",
+      "id": "s-613049ea",
+      "title": "Researchers build a hemp plastic that rivals PET",
+      "url": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
+      "date": "2026-12-29T00:00:04.000Z",
+      "category": "Climate",
       "region": "Global",
       "location": null,
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/29/winterline-mussoorie-2026-12-29-13-39-58.png",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-10.png",
       "firstSeenAt": "2026-12-29T14:29:44.345Z",
       "isNew": false,
       "score": 86
@@ -816,22 +854,7 @@
       "image": "https://www.optimistdaily.com/wp-content/uploads/10-10.png",
       "firstSeenAt": "2026-12-29T14:29:44.345Z",
       "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-613049ea",
-      "title": "Researchers build a hemp plastic that rivals PET",
-      "url": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:04.000Z",
-      "category": "Climate",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-10.png",
-      "firstSeenAt": "2026-12-29T14:29:44.345Z",
-      "isNew": false,
-      "score": 89
+      "score": 86
     },
     {
       "id": "s-fbbe641c",
@@ -847,6 +870,21 @@
       "firstSeenAt": "2026-12-25T14:37:00.517Z",
       "isNew": false,
       "score": 84
+    },
+    {
+      "id": "s-24b22753",
+      "title": "2026 was filled with a whole lot of good news — these were your top stories of the year",
+      "url": "https://www.goodgoodgood.co/articles/top-good-news-stories-2026",
+      "source": "Good Good Good",
+      "summary": "From the planet to animals, and neighbors doing good — these were your favorite good news stories from 2026.",
+      "date": "2026-12-28T15:44:00.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6ad666a6461776beb178f0d0_6abd690652f71d0bb969fbd6_san-antonio-wildlife-crossing-phil-hardberger-park.jpeg",
+      "firstSeenAt": "2026-12-29T01:27:53.563Z",
+      "isNew": false,
+      "score": 80
     },
     {
       "id": "s-1614abfe",
@@ -881,36 +919,6 @@
       "firstSeenAt": "2026-12-26T13:11:07.340Z",
       "isNew": false,
       "score": 80
-    },
-    {
-      "id": "s-24b22753",
-      "title": "2026 was filled with a whole lot of good news — these were your top stories of the year",
-      "url": "https://www.goodgoodgood.co/articles/top-good-news-stories-2026",
-      "source": "Good Good Good",
-      "summary": "From the planet to animals, and neighbors doing good — these were your favorite good news stories from 2026.",
-      "date": "2026-12-28T15:44:00.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6ad666a6461776beb178f0d0_6abd690652f71d0bb969fbd6_san-antonio-wildlife-crossing-phil-hardberger-park.jpeg",
-      "firstSeenAt": "2026-12-29T01:27:53.563Z",
-      "isNew": false,
-      "score": 80
-    },
-    {
-      "id": "s-5c5cad1c",
-      "title": "How forgiveness and friendship can overcome hatred - Positive News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPend5dmlKMGdCS0x1WG1nLWl0a2VCSVJwcG9XR3B3U191WWtSb29CSnFqdko1MHM5b0V6LWhDNDNvNmJ3UDk2NGl5aWdlZ2tvUjJpdjJCRkQzeDFGN1AyTHJrVlpqb1k1V0hTOHNPYmJNNThBenNQMFZYMWVHaDZUY2t4S1RPbkh3dXNMbW5R?oc=5",
-      "source": "Positive News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPend5dmlKMGdCS0x1WG1nLWl0a2VCSVJwcG9XR3B3U191WWtSb29CSnFqdko1MHM5b0V6LWhDNDNvNmJ3UDk2NGl5aWdlZ2tvUjJpdjJCRkQzeDFGN1AyTHJrVlpqb1k1V0hTOHNPYmJNNThBenNQMFZYMWVHaDZUY2t4S1RPbkh3dXNMbW5R?oc=5\" target=\"_blank\">How forgiveness",
-      "date": "2026-12-24T05:09:30.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": null,
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": true,
-      "score": 85
     },
     {
       "id": "s-6fce98a4",
@@ -951,23 +959,23 @@
       "score": 84
     },
     {
-      "id": "s-238cb74c",
-      "title": "Evidence stacks up: Webb details some of first stars to form",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
-      "source": "ESA Space",
-      "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from",
-      "date": "2026-12-18T13:00:00.000Z",
-      "category": "Space",
-      "region": "Americas",
+      "id": "s-231503f1",
+      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+      "source": "Reasons to be Cheerful",
+      "summary": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious experience. Not anymore, thou",
+      "date": "2026-12-21T08:00:20.000Z",
+      "category": "Community",
+      "region": "Global",
       "location": {
-        "name": "Europe",
-        "lat": 49,
-        "lon": 14
+        "name": "Colombia",
+        "lat": 4.57,
+        "lon": -74.3
       },
-      "image": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_20220808_115832071-scaled.jpg",
+      "firstSeenAt": "2026-12-31T04:55:13.311Z",
       "isNew": true,
-      "score": 84
+      "score": 82
     }
   ]
 }
