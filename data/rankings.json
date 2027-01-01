@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T14:27:58.653Z",
-  "totalStoriesCounted": 131,
+  "updated": "2027-01-01T23:14:11.664Z",
+  "totalStoriesCounted": 132,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -132,7 +132,8 @@
     "s-31dd211e",
     "s-21133ca5",
     "s-de527cdc",
-    "s-021e21f7"
+    "s-021e21f7",
+    "s-4528e513"
   ],
   "countries": [
     {
@@ -158,12 +159,12 @@
     {
       "country": "United Kingdom",
       "region": "Europe",
-      "totalScore": 708,
-      "count": 8,
+      "totalScore": 799,
+      "count": 9,
       "maxScore": 98,
       "minYear": 2024,
       "maxYear": 2027,
-      "avgScore": 88.5
+      "avgScore": 88.8
     },
     {
       "country": "China",
