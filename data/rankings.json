@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T05:15:09.838Z",
-  "totalStoriesCounted": 124,
+  "updated": "2027-01-01T14:27:58.653Z",
+  "totalStoriesCounted": 131,
   "countedIds": [
     "a-2026-artemis2",
     "a-2025-renewables",
@@ -125,24 +125,31 @@
     "s-03b2f478",
     "s-66643310",
     "s-ceb046ab",
-    "s-de3b74d0"
+    "s-de3b74d0",
+    "s-22733b92",
+    "s-854ad68e",
+    "s-19ceceed",
+    "s-31dd211e",
+    "s-21133ca5",
+    "s-de527cdc",
+    "s-021e21f7"
   ],
   "countries": [
     {
       "country": "United States",
       "region": "Americas",
-      "totalScore": 4330,
-      "count": 49,
+      "totalScore": 4503,
+      "count": 51,
       "maxScore": 99,
       "minYear": 2006,
-      "maxYear": 2026,
-      "avgScore": 88.4
+      "maxYear": 2027,
+      "avgScore": 88.3
     },
     {
       "country": "India",
       "region": "Asia-Pacific",
-      "totalScore": 2446,
-      "count": 28,
+      "totalScore": 2796,
+      "count": 32,
       "maxScore": 95,
       "minYear": 2017,
       "maxYear": 2027,
@@ -151,12 +158,12 @@
     {
       "country": "United Kingdom",
       "region": "Europe",
-      "totalScore": 620,
-      "count": 7,
+      "totalScore": 708,
+      "count": 8,
       "maxScore": 98,
       "minYear": 2024,
-      "maxYear": 2026,
-      "avgScore": 88.6
+      "maxYear": 2027,
+      "avgScore": 88.5
     },
     {
       "country": "China",
