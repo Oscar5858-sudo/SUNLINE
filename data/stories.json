@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T23:07:44.328Z",
+  "updated": "2027-01-01T05:15:09.838Z",
   "bounty": "https://poidh.xyz/base/bounty/1627",
   "stats": {
     "fetched": 415,
     "verified": 48,
-    "rejected": 54,
-    "newCount": 6,
-    "locatedCount": 27,
+    "rejected": 55,
+    "newCount": 2,
+    "locatedCount": 28,
     "imageCount": 47,
     "sourcesActive": [
       "Good News Network",
@@ -21,20 +21,20 @@
       "ESA Space"
     ],
     "regionCounts": {
-      "Americas": 10,
+      "Americas": 11,
       "Europe": 4,
       "Africa": 1,
       "Asia-Pacific": 7,
-      "Global": 26
+      "Global": 25
     },
     "categoryCounts": {
       "Space": 5,
-      "Culture": 2,
-      "Community": 21,
+      "Community": 20,
       "Wildlife": 8,
-      "Science": 4,
-      "Health": 4,
       "Climate": 3,
+      "Science": 4,
+      "Culture": 2,
+      "Health": 5,
       "Tech": 1
     }
   },
@@ -110,6 +110,16 @@
       "reason": "Clickbait phrase: \"exposed\""
     },
     {
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "source": "NASA",
+      "reason": "Headline keyword: \"trump\""
+    },
+    {
+      "title": "Wee-cycling – turning festivalgoers’ pee into fertiliser for trees - Positive News",
+      "source": "Positive News",
+      "reason": "Unreachable link"
+    },
+    {
       "title": "Good News in History, December 29",
       "source": "Good News Network",
       "reason": "Recurring history roundup"
@@ -148,16 +158,6 @@
       "title": "Even a broken link can trigger a dangerous AI “meltdown”",
       "source": "ScienceDaily",
       "reason": "Outside constructive signal filter"
-    },
-    {
-      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-      "source": "ScienceDaily",
-      "reason": "Outside constructive signal filter"
-    },
-    {
-      "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-      "source": "ScienceDaily",
-      "reason": "Outside constructive signal filter"
     }
   ],
   "stories": [
@@ -177,27 +177,27 @@
       },
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365",
       "firstSeenAt": "2026-12-31T23:07:44.328Z",
-      "isNew": true,
+      "isNew": false,
       "score": 87
     },
     {
-      "id": "s-f65b5032",
-      "title": "15 Nature Experiences Across 5 Cities to Make Your First Weekend of 2027 Special",
-      "url": "https://thebetterindia.com/conservation/nature/new-year-2027-nature-experiences-india-12970374",
+      "id": "s-de3b74d0",
+      "title": "Why Does India Celebrate New Year on 1 January When It Has Its Own Traditional Calendars?",
+      "url": "https://thebetterindia.com/culture/why-india-celebrates-january-1-new-year-history-gregorian-calendar-12943329",
       "source": "The Better India",
-      "summary": "A new year doesn't always have to begin with crowded parties, loud music and elaborate celebrations. Sometimes, all you need is an early morning, a pair of binoculars, a quiet trail or a beautiful sunset to make the first weekend of the year memorable. Whether it is watching migr",
-      "date": "2026-12-31T10:41:50.000Z",
-      "category": "Culture",
-      "region": "Asia-Pacific",
+      "summary": "Every 31 December, as clocks approach midnight, millions of Indians count down to a new year. Fireworks light up city skylines, families exchange wishes, and calendars are replaced with fresh ones. Yet, come April, many of these same households will celebrate another New Year, wi",
+      "date": "2027-01-01T02:30:37.000Z",
+      "category": "Community",
+      "region": "Europe",
       "location": {
-        "name": "Delhi, India",
-        "lat": 28.61,
-        "lon": 77.21
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
       },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/31/new-year-2025-2026-12-31-16-04-58.jpg",
-      "firstSeenAt": "2026-12-31T13:51:30.902Z",
-      "isNew": false,
-      "score": 89
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/1-2026-12-24-12-59-47.png",
+      "firstSeenAt": "2027-01-01T05:15:09.838Z",
+      "isNew": true,
+      "score": 86
     },
     {
       "id": "s-e5ce6482",
@@ -234,152 +234,23 @@
       },
       "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released.jpg",
       "firstSeenAt": "2026-12-31T23:07:44.328Z",
-      "isNew": true,
+      "isNew": false,
       "score": 97
     },
     {
-      "id": "s-66643310",
-      "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
-      "source": "ScienceDaily",
-      "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
-      "date": "2026-12-31T10:27:35.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": {
-        "name": "Boston, USA",
-        "lat": 42.36,
-        "lon": -71.06
-      },
-      "image": "https://www.sciencedaily.com/images/1920/bright-glowing-cancer-cell-destruction.webp",
-      "firstSeenAt": "2026-12-31T23:07:44.328Z",
-      "isNew": true,
-      "score": 86
-    },
-    {
-      "id": "s-c3e0025c",
-      "title": "How Bar-Headed Geese Fly Over the Himalayas With So Little Oxygen",
-      "url": "https://thebetterindia.com/wildlife/bar-headed-goose-himalayan-migration-india-12967631",
-      "source": "The Better India",
-      "summary": "On 8 November 2026, about ten travellers dropped out of the sky over Magadi Kere, a lake in Karnataka's Gadag district. Deccan Herald reported that this first batch arrived right on schedule. Birder Sangamesh Kadagad, who has watched them for a decade, told the newspaper that ear",
-      "date": "2026-12-31T10:12:45.000Z",
-      "category": "Community",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/31/feature-74-2026-12-31-10-45-31.png",
-      "firstSeenAt": "2026-12-31T13:51:30.902Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-2ed6fb55",
-      "title": "The Year in Cheer",
-      "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
-      "source": "Reasons to be Cheerful",
-      "summary": "Happy New Year! At the end of each year, we look back at the many surprising, impressive, weird and wonderful ways the world has gotten better. So here it is, our epic list — may it bring you cheer, inspiration and hope for the year to come. Note: Some of",
-      "date": "2026-12-31T08:00:58.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "Australia",
-        "lat": -25.27,
-        "lon": 133.77
-      },
-      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/01/shutterstock_752539543-scaled.jpg",
-      "firstSeenAt": "2026-12-31T13:51:30.902Z",
-      "isNew": false,
-      "score": 84
-    },
-    {
-      "id": "s-ceb046ab",
-      "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
-      "source": "ScienceDaily",
-      "summary": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the la",
-      "date": "2026-12-31T09:07:41.000Z",
+      "id": "s-2c1894c1",
+      "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman's Beloved Dog Home",
+      "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+      "source": "Good News Network",
+      "summary": "A woman's lost dog in the Adirondacks captured the hearts of his rescuers after a 3-week goose chase that saw him play homewrecker among a family of coyotes. Tucker just has that about him: one look into the gentle eyes of this border collie-black Lab mix is all it takes—whether ",
+      "date": "2026-12-31T12:30:33.000Z",
       "category": "Wildlife",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "Australia",
-        "lat": -25.27,
-        "lon": 133.77
-      },
-      "image": "https://www.sciencedaily.com/images/1920/saltwater-crocodile.webp",
-      "firstSeenAt": "2026-12-31T23:07:44.328Z",
-      "isNew": true,
-      "score": 89
-    },
-    {
-      "id": "s-2c6b4596",
-      "title": "He’s 100 & Still Practising Law: Meet the Guinness World Record Holder With a Rare Honour",
-      "url": "https://thebetterindia.com/senior-citizens/pbalasubramanian-menon-100-year-old-lawyer-guinness-record-12965106",
-      "source": "The Better India",
-      "summary": "",
-      "date": "2026-12-31T06:30:38.000Z",
-      "category": "Community",
       "region": "Global",
       "location": null,
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/31/p-balasubramanian-menon-2026-12-31-15-52-01.png",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Tammy-Larabee-supplied-to-Spectrum-News.jpg",
       "firstSeenAt": "2026-12-31T13:51:30.902Z",
       "isNew": false,
-      "score": 79
-    },
-    {
-      "id": "s-c34bdcc0",
-      "title": "The 21 stories that made us rethink the world in 2026 - Positive News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmxhU3VDMk43RXF1cU1TYjZYX0ZhZy1YdDlJdkVKQzZ6blhmQkU3NGphT3NsUklzU3pwcHdNTV9pQjlSWUcxbkI0eUFwYWViYjZUNmxyMm5wVmt1Ykp6QlU0YVRzcGduX251TEhNZmljczZGV2RXVmtWR2xFbm44eWhzMms0b3gtcXp1LXV6WkdjQQ?oc=5",
-      "source": "Positive News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmxhU3VDMk43RXF1cU1TYjZYX0ZhZy1YdDlJdkVKQzZ6blhmQkU3NGphT3NsUklzU3pwcHdNTV9pQjlSWUcxbkI0eUFwYWViYjZUNmxyMm5wVmt1Ykp6QlU0YVRzcGduX251TEhNZmljczZGV2RXVmtWR2xFbm44eWhzMms0b3gtcXp1LXV6WkdjQQ?oc=5\" target=\"_blank\">The 21 st",
-      "date": "2026-12-31T07:05:46.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": null,
-      "firstSeenAt": "2026-12-31T13:51:30.902Z",
-      "isNew": false,
-      "score": 88
-    },
-    {
-      "id": "s-3984a4cc",
-      "title": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
-      "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
-      "date": "2026-12-31T00:00:54.000Z",
-      "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "North Carolina, USA",
-        "lat": 35.76,
-        "lon": -79.02
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/11-5.png",
-      "firstSeenAt": "2026-12-31T13:51:30.902Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-337a263a",
-      "title": "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
-      "url": "https://thebetterindia.com/culture/kutch-soof-embroidery-laxmi-puwar-women-artisan-business-12965025",
-      "source": "The Better India",
-      "summary": "When the devastating 2001 Bhuj earthquake destroyed her village school, Laxmi Puwar&rsquo;s education came to an abrupt end after Class 7. However, the traditional Soof embroidery she had learnt from her mother and grandmothers eventually brought her back to the classroom &mdash;",
-      "date": "2026-12-31T02:30:37.000Z",
-      "category": "Community",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/30/soof-embroidery-in-kutch-2026-12-30-18-36-35.jpg",
-      "firstSeenAt": "2026-12-31T04:55:13.311Z",
-      "isNew": false,
-      "score": 92
+      "score": 85
     },
     {
       "id": "s-ac9e5750",
@@ -412,53 +283,118 @@
       "location": null,
       "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
       "firstSeenAt": "2026-12-31T23:07:44.328Z",
-      "isNew": true,
+      "isNew": false,
       "score": 94
     },
     {
-      "id": "s-2c1894c1",
-      "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman's Beloved Dog Home",
-      "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
-      "source": "Good News Network",
-      "summary": "A woman's lost dog in the Adirondacks captured the hearts of his rescuers after a 3-week goose chase that saw him play homewrecker among a family of coyotes. Tucker just has that about him: one look into the gentle eyes of this border collie-black Lab mix is all it takes—whether ",
-      "date": "2026-12-31T12:30:33.000Z",
-      "category": "Wildlife",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Tammy-Larabee-supplied-to-Spectrum-News.jpg",
-      "firstSeenAt": "2026-12-31T13:51:30.902Z",
-      "isNew": false,
-      "score": 85
-    },
-    {
-      "id": "s-bcb59f8b",
-      "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+      "id": "s-66643310",
+      "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
       "source": "ScienceDaily",
-      "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
-      "date": "2026-12-31T04:05:50.000Z",
+      "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
+      "date": "2026-12-31T10:27:35.000Z",
       "category": "Science",
       "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/biological-aging-eye-clock.webp",
+      "location": {
+        "name": "Boston, USA",
+        "lat": 42.36,
+        "lon": -71.06
+      },
+      "image": "https://www.sciencedaily.com/images/1920/bright-glowing-cancer-cell-destruction.webp",
       "firstSeenAt": "2026-12-31T23:07:44.328Z",
-      "isNew": true,
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-2ed6fb55",
+      "title": "The Year in Cheer",
+      "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+      "source": "Reasons to be Cheerful",
+      "summary": "Happy New Year! At the end of each year, we look back at the many surprising, impressive, weird and wonderful ways the world has gotten better. So here it is, our epic list — may it bring you cheer, inspiration and hope for the year to come. Note: Some of",
+      "date": "2026-12-31T08:00:58.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "Australia",
+        "lat": -25.27,
+        "lon": 133.77
+      },
+      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/01/shutterstock_752539543-scaled.jpg",
+      "firstSeenAt": "2026-12-31T13:51:30.902Z",
+      "isNew": false,
+      "score": 84
+    },
+    {
+      "id": "s-c3e0025c",
+      "title": "How Bar-Headed Geese Fly Over the Himalayas With So Little Oxygen",
+      "url": "https://thebetterindia.com/wildlife/bar-headed-goose-himalayan-migration-india-12967631",
+      "source": "The Better India",
+      "summary": "On 8 November 2026, about ten travellers dropped out of the sky over Magadi Kere, a lake in Karnataka's Gadag district. Deccan Herald reported that this first batch arrived right on schedule. Birder Sangamesh Kadagad, who has watched them for a decade, told the newspaper that ear",
+      "date": "2026-12-31T10:12:45.000Z",
+      "category": "Community",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/31/feature-74-2026-12-31-10-45-31.png",
+      "firstSeenAt": "2026-12-31T13:51:30.902Z",
+      "isNew": false,
       "score": 89
     },
     {
-      "id": "s-aa265785",
-      "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
-      "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
-      "source": "Good Good Good",
-      "summary": "AutismCertified, a new online directory, was created by the parent of an autistic child to help other families navigate the world.",
-      "date": "2026-12-30T22:46:00.000Z",
+      "id": "s-f65b5032",
+      "title": "15 Nature Experiences Across 5 Cities to Make Your First Weekend of 2027 Special",
+      "url": "https://thebetterindia.com/conservation/nature/new-year-2027-nature-experiences-india-12970374",
+      "source": "The Better India",
+      "summary": "A new year doesn't always have to begin with crowded parties, loud music and elaborate celebrations. Sometimes, all you need is an early morning, a pair of binoculars, a quiet trail or a beautiful sunset to make the first weekend of the year memorable. Whether it is watching migr",
+      "date": "2026-12-31T10:41:50.000Z",
+      "category": "Culture",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Delhi, India",
+        "lat": 28.61,
+        "lon": 77.21
+      },
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/31/new-year-2025-2026-12-31-16-04-58.jpg",
+      "firstSeenAt": "2026-12-31T13:51:30.902Z",
+      "isNew": false,
+      "score": 89
+    },
+    {
+      "id": "s-3984a4cc",
+      "title": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
+      "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:54.000Z",
       "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "North Carolina, USA",
+        "lat": 35.76,
+        "lon": -79.02
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-5.png",
+      "firstSeenAt": "2026-12-31T13:51:30.902Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-2c6b4596",
+      "title": "He’s 100 & Still Practising Law: Meet the Guinness World Record Holder With a Rare Honour",
+      "url": "https://thebetterindia.com/senior-citizens/pbalasubramanian-menon-100-year-old-lawyer-guinness-record-12965106",
+      "source": "The Better India",
+      "summary": "",
+      "date": "2026-12-31T06:30:38.000Z",
+      "category": "Community",
       "region": "Global",
       "location": null,
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b3588bc60cc5825c27e809f_6b3588bb42f6f301380651ba_new-years-eve-autism-certified-featured.webp",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/31/p-balasubramanian-menon-2026-12-31-15-52-01.png",
+      "firstSeenAt": "2026-12-31T13:51:30.902Z",
       "isNew": false,
-      "score": 87
+      "score": 79
     },
     {
       "id": "s-2767e26e",
@@ -480,6 +416,89 @@
       "score": 89
     },
     {
+      "id": "s-ceb046ab",
+      "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "source": "ScienceDaily",
+      "summary": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the la",
+      "date": "2026-12-31T09:07:41.000Z",
+      "category": "Wildlife",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Australia",
+        "lat": -25.27,
+        "lon": 133.77
+      },
+      "image": "https://www.sciencedaily.com/images/1920/saltwater-crocodile.webp",
+      "firstSeenAt": "2026-12-31T23:07:44.328Z",
+      "isNew": false,
+      "score": 89
+    },
+    {
+      "id": "s-bcb59f8b",
+      "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
+      "date": "2026-12-31T04:05:50.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/biological-aging-eye-clock.webp",
+      "firstSeenAt": "2026-12-31T23:07:44.328Z",
+      "isNew": false,
+      "score": 89
+    },
+    {
+      "id": "s-c34bdcc0",
+      "title": "The 21 stories that made us rethink the world in 2026 - Positive News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmxhU3VDMk43RXF1cU1TYjZYX0ZhZy1YdDlJdkVKQzZ6blhmQkU3NGphT3NsUklzU3pwcHdNTV9pQjlSWUcxbkI0eUFwYWViYjZUNmxyMm5wVmt1Ykp6QlU0YVRzcGduX251TEhNZmljczZGV2RXVmtWR2xFbm44eWhzMms0b3gtcXp1LXV6WkdjQQ?oc=5",
+      "source": "Positive News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmxhU3VDMk43RXF1cU1TYjZYX0ZhZy1YdDlJdkVKQzZ6blhmQkU3NGphT3NsUklzU3pwcHdNTV9pQjlSWUcxbkI0eUFwYWViYjZUNmxyMm5wVmt1Ykp6QlU0YVRzcGduX251TEhNZmljczZGV2RXVmtWR2xFbm44eWhzMms0b3gtcXp1LXV6WkdjQQ?oc=5\" target=\"_blank\">The 21 st",
+      "date": "2026-12-31T07:05:46.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": null,
+      "firstSeenAt": "2026-12-31T13:51:30.902Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
+      "id": "s-337a263a",
+      "title": "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
+      "url": "https://thebetterindia.com/culture/kutch-soof-embroidery-laxmi-puwar-women-artisan-business-12965025",
+      "source": "The Better India",
+      "summary": "When the devastating 2001 Bhuj earthquake destroyed her village school, Laxmi Puwar&rsquo;s education came to an abrupt end after Class 7. However, the traditional Soof embroidery she had learnt from her mother and grandmothers eventually brought her back to the classroom &mdash;",
+      "date": "2026-12-31T02:30:37.000Z",
+      "category": "Community",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/30/soof-embroidery-in-kutch-2026-12-30-18-36-35.jpg",
+      "firstSeenAt": "2026-12-31T04:55:13.311Z",
+      "isNew": false,
+      "score": 92
+    },
+    {
+      "id": "s-aa265785",
+      "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
+      "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
+      "source": "Good Good Good",
+      "summary": "AutismCertified, a new online directory, was created by the parent of an autistic child to help other families navigate the world.",
+      "date": "2026-12-30T22:46:00.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b3588bc60cc5825c27e809f_6b3588bb42f6f301380651ba_new-years-eve-autism-certified-featured.webp",
+      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "isNew": false,
+      "score": 87
+    },
+    {
       "id": "s-08259fff",
       "title": "Period tax scrapped in Pakistan: what the ruling means for women",
       "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
@@ -494,63 +513,6 @@
         "lon": 69.35
       },
       "image": "https://www.optimistdaily.com/wp-content/uploads/10-12.png",
-      "firstSeenAt": "2026-12-31T13:51:30.902Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-e8f33087",
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-      "source": "NASA",
-      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Mart",
-      "date": "2026-12-30T19:07:59.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
-      },
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
-      "firstSeenAt": "2026-12-31T04:55:13.311Z",
-      "isNew": false,
-      "score": 87
-    },
-    {
-      "id": "s-022db527",
-      "title": "Climate attribution science just changed the rules for fossil fuel lawsuits",
-      "url": "https://www.optimistdaily.com/2026/12/climate-attribution-science-just-changed-the-rules-for-fossil-fuel-lawsuits-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
-      "date": "2026-12-31T00:00:18.000Z",
-      "category": "Climate",
-      "region": "Americas",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/8-11.png",
-      "firstSeenAt": "2026-12-31T13:51:30.902Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-3eaf01de",
-      "title": "Baltimore reimagines what 911 can do, with $400 million to back it up",
-      "url": "https://www.optimistdaily.com/2026/12/baltimore-reimagines-what-911-can-do-with-400-million-to-back-it-up-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
-      "date": "2026-12-31T00:00:34.000Z",
-      "category": "Community",
-      "region": "Americas",
-      "location": {
-        "name": "United States",
-        "lat": 39.83,
-        "lon": -98.58
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-12.png",
       "firstSeenAt": "2026-12-31T13:51:30.902Z",
       "isNew": false,
       "score": 86
@@ -575,6 +537,78 @@
       "score": 87
     },
     {
+      "id": "s-3eaf01de",
+      "title": "Baltimore reimagines what 911 can do, with $400 million to back it up",
+      "url": "https://www.optimistdaily.com/2026/12/baltimore-reimagines-what-911-can-do-with-400-million-to-back-it-up-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:34.000Z",
+      "category": "Community",
+      "region": "Americas",
+      "location": {
+        "name": "United States",
+        "lat": 39.83,
+        "lon": -98.58
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-12.png",
+      "firstSeenAt": "2026-12-31T13:51:30.902Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-e8f33087",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "source": "NASA",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Mart",
+      "date": "2026-12-30T19:07:59.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
+      "firstSeenAt": "2026-12-31T04:55:13.311Z",
+      "isNew": false,
+      "score": 87
+    },
+    {
+      "id": "s-0ea9414d",
+      "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
+      "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+      "source": "Good News Network",
+      "summary": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this year. This included a world-first marriage back in March of two forms of infrastru",
+      "date": "2026-12-30T20:00:07.000Z",
+      "category": "Tech",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-%C2%A9-SNAPePhoto-released-via-sbp.jpg",
+      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
+      "id": "s-74da19d9",
+      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "source": "Good News Network",
+      "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country's northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country's ReWild Arabia program which seeks to restore he",
+      "date": "2026-12-30T16:30:14.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": {
+        "name": "Saudi Arabia",
+        "lat": 23.89,
+        "lon": 45.08
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
+      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "isNew": false,
+      "score": 94
+    },
+    {
       "id": "s-8292a407",
       "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
       "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
@@ -594,31 +628,16 @@
       "score": 88
     },
     {
-      "id": "s-0ea9414d",
-      "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
-      "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
-      "source": "Good News Network",
-      "summary": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this year. This included a world-first marriage back in March of two forms of infrastru",
-      "date": "2026-12-30T20:00:07.000Z",
-      "category": "Tech",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-%C2%A9-SNAPePhoto-released-via-sbp.jpg",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": false,
-      "score": 88
-    },
-    {
-      "id": "s-744073f4",
-      "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+      "id": "s-7331437d",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
       "source": "ScienceDaily",
-      "summary": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathw",
-      "date": "2026-12-30T16:10:10.000Z",
-      "category": "Wildlife",
+      "summary": ", drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+      "date": "2026-12-30T15:49:22.000Z",
+      "category": "Space",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/human-brain-neuron-activity.webp",
+      "image": "https://www.sciencedaily.com/images/1920/mars-surface-hypolith-inset.webp",
       "firstSeenAt": "2026-12-30T23:14:56.556Z",
       "isNew": false,
       "score": 86
@@ -643,23 +662,23 @@
       "score": 89
     },
     {
-      "id": "s-74da19d9",
-      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
-      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "id": "s-74ff81f0",
+      "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
       "source": "Good News Network",
-      "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country's northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country's ReWild Arabia program which seeks to restore he",
-      "date": "2026-12-30T16:30:14.000Z",
-      "category": "Wildlife",
-      "region": "Global",
+      "summary": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began. The Amazon Basin lost just 1,288 square miles of forests between July of 2025 and 2026. That represents a 42% reduction from the previ",
+      "date": "2026-12-30T14:00:39.000Z",
+      "category": "Community",
+      "region": "Americas",
       "location": {
-        "name": "Saudi Arabia",
-        "lat": 23.89,
-        "lon": 45.08
+        "name": "Brazil",
+        "lat": -10.33,
+        "lon": -53.2
       },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
       "firstSeenAt": "2026-12-30T23:14:56.556Z",
       "isNew": false,
-      "score": 94
+      "score": 88
     },
     {
       "id": "s-03e0fc87",
@@ -681,81 +700,17 @@
       "score": 86
     },
     {
-      "id": "s-9fdfa66d",
-      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "id": "s-744073f4",
+      "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
       "source": "ScienceDaily",
-      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like",
-      "date": "2026-12-30T13:40:21.000Z",
-      "category": "Health",
+      "summary": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathw",
+      "date": "2026-12-30T16:10:10.000Z",
+      "category": "Wildlife",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
+      "image": "https://www.sciencedaily.com/images/1920/human-brain-neuron-activity.webp",
       "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-7331437d",
-      "title": "Life on Mars could be hiding just millimeters beneath the surface",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-      "source": "ScienceDaily",
-      "summary": ", drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
-      "date": "2026-12-30T15:49:22.000Z",
-      "category": "Space",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/mars-surface-hypolith-inset.webp",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-74ff81f0",
-      "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
-      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
-      "source": "Good News Network",
-      "summary": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began. The Amazon Basin lost just 1,288 square miles of forests between July of 2025 and 2026. That represents a 42% reduction from the previ",
-      "date": "2026-12-30T14:00:39.000Z",
-      "category": "Community",
-      "region": "Americas",
-      "location": {
-        "name": "Brazil",
-        "lat": -10.33,
-        "lon": -53.2
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": false,
-      "score": 88
-    },
-    {
-      "id": "s-8aadc18b",
-      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
-      "source": "ScienceDaily",
-      "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatme",
-      "date": "2026-12-30T12:56:44.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/alzheimers-disease-fda-blood-test.webp",
-      "firstSeenAt": "2026-12-30T23:14:56.556Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-ff56e01d",
-      "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
-      "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:53.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/12-3.png",
-      "firstSeenAt": "2026-12-30T04:50:09.462Z",
       "isNew": false,
       "score": 86
     },
@@ -775,38 +730,19 @@
       "score": 89
     },
     {
-      "id": "s-5639bbd0",
-      "title": "WasteBar turns cigarette butt waste into food currency in the Netherlands",
-      "url": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:45.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "Netherlands",
-        "lat": 52.37,
-        "lon": 4.9
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/10-11.png",
-      "firstSeenAt": "2026-12-30T04:50:09.462Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-d7d7e24e",
-      "title": "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
-      "url": "https://thebetterindia.com/gardening/grow-winter-vegetables-at-home-container-gardening-tips-abhinav-yadav-instagram-12960579",
-      "source": "The Better India",
-      "summary": "You do not need a large garden or a backyard to grow your own vegetables . Even a few containers on a balcony or windowsill can give you a consistent supply of fresh greens. The trick is to start with the right vegetables, prepare a suitable soil mix, and give your plants a littl",
-      "date": "2026-12-30T07:00:38.000Z",
-      "category": "Community",
+      "id": "s-8aadc18b",
+      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "source": "ScienceDaily",
+      "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatme",
+      "date": "2026-12-30T12:56:44.000Z",
+      "category": "Science",
       "region": "Global",
       "location": null,
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/29/grow-vegetables-at-home-2026-12-29-17-53-38.jpeg",
-      "firstSeenAt": "2026-12-30T13:38:04.870Z",
+      "image": "https://www.sciencedaily.com/images/1920/alzheimers-disease-fda-blood-test.webp",
+      "firstSeenAt": "2026-12-30T23:14:56.556Z",
       "isNew": false,
-      "score": 89
+      "score": 86
     },
     {
       "id": "s-1d1ccbd4",
@@ -824,39 +760,54 @@
       "score": 88
     },
     {
-      "id": "s-d7fcfb9d",
-      "title": "Yale will offer free tuition to families earning under $200,000 starting in 2026",
-      "url": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+      "id": "s-9fdfa66d",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "source": "ScienceDaily",
+      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like",
+      "date": "2026-12-30T13:40:21.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
+      "firstSeenAt": "2026-12-30T23:14:56.556Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-022db527",
+      "title": "Climate attribution science just changed the rules for fossil fuel lawsuits",
+      "url": "https://www.optimistdaily.com/2026/12/climate-attribution-science-just-changed-the-rules-for-fossil-fuel-lawsuits-2/",
       "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:14.000Z",
-      "category": "Community",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:18.000Z",
+      "category": "Climate",
+      "region": "Americas",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/8-11.png",
+      "firstSeenAt": "2026-12-31T13:51:30.902Z",
+      "isNew": false,
+      "score": 89
+    },
+    {
+      "id": "s-0e3c0fe9",
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-",
+      "date": "2026-12-29T23:07:29.000Z",
+      "category": "Science",
       "region": "Global",
       "location": {
         "name": "Boston, USA",
         "lat": 42.36,
         "lon": -71.06
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/8-10.png",
-      "firstSeenAt": "2026-12-30T04:50:09.462Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-6e63e756",
-      "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
-      "url": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:29.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "London, UK",
-        "lat": 51.51,
-        "lon": -0.13
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-11.png",
+      "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
       "firstSeenAt": "2026-12-30T04:50:09.462Z",
       "isNew": false,
       "score": 86
@@ -892,38 +843,23 @@
       "score": 80
     },
     {
-      "id": "s-0e3c0fe9",
-      "title": "The “impossible” LED breakthrough that could change everything",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-",
-      "date": "2026-12-29T23:07:29.000Z",
-      "category": "Science",
-      "region": "Global",
+      "id": "s-5639bbd0",
+      "title": "WasteBar turns cigarette butt waste into food currency in the Netherlands",
+      "url": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:45.000Z",
+      "category": "Community",
+      "region": "Europe",
       "location": {
-        "name": "Boston, USA",
-        "lat": 42.36,
-        "lon": -71.06
+        "name": "Netherlands",
+        "lat": 52.37,
+        "lon": 4.9
       },
-      "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/10-11.png",
       "firstSeenAt": "2026-12-30T04:50:09.462Z",
       "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-c5557adf",
-      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-      "source": "ScienceDaily",
-      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
-      "date": "2026-12-29T15:02:37.000Z",
-      "category": "Wildlife",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
-      "firstSeenAt": "2026-12-29T23:02:30.295Z",
-      "isNew": false,
-      "score": 86
+      "score": 83
     },
     {
       "id": "s-1614abfe",
@@ -960,6 +896,21 @@
       "score": 80
     },
     {
+      "id": "s-ff56e01d",
+      "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+      "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:53.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.optimistdaily.com/wp-content/uploads/12-3.png",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
       "id": "s-cc4d479f",
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
       "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
@@ -988,6 +939,59 @@
       "firstSeenAt": "2026-12-25T14:37:00.517Z",
       "isNew": false,
       "score": 84
+    },
+    {
+      "id": "s-6fce98a4",
+      "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
+      "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+      "source": "Good Good Good",
+      "summary": "The Maryland Deaf Community Center opened in August 2026, and it’s already proved to be a foundational part of the community for Deaf families in Frederick.",
+      "date": "2026-12-23T21:20:00.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "Maryland, USA",
+        "lat": 39,
+        "lon": -76.85
+      },
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2c3a77db8259ba27b46cd4_6b2c3a76db8259ba27b46cb6_deaf-santa-claus-frederick-maryland-featured-4.webp",
+      "firstSeenAt": "2027-01-01T05:15:09.838Z",
+      "isNew": true,
+      "score": 84
+    },
+    {
+      "id": "s-c5557adf",
+      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "source": "ScienceDaily",
+      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
+      "date": "2026-12-29T15:02:37.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
+      "firstSeenAt": "2026-12-29T23:02:30.295Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-d7fcfb9d",
+      "title": "Yale will offer free tuition to families earning under $200,000 starting in 2026",
+      "url": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:14.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": {
+        "name": "Boston, USA",
+        "lat": 42.36,
+        "lon": -71.06
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/8-10.png",
+      "firstSeenAt": "2026-12-30T04:50:09.462Z",
+      "isNew": false,
+      "score": 86
     }
   ]
 }
